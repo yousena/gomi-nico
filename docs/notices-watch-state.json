@@ -1,6 +1,108 @@
 {
   "_readme": "お知らせ（notices）定期監視タスク用の状態ファイル。週次スケジュールタスクが読み書きする。known_urlsは『既に把握済み＝新着として報告しない』URLの一覧。手動でdata_{city}.jsonにnoticesを追加した際は、このファイルのknown_urlsにもそのURLを追記しておくこと（忘れると次回の巡回で「新着候補」として二重報告される）。",
   "cities": {
+    "ranzan": {
+      "label": "嵐山町",
+      "check_url": "https://www.town.ranzan.saitama.jp/category/15-12-0-0-0-0-0-0-0-0.html",
+      "check_note": "トップ・カテゴリページに日付付きの新着一覧がなく、更新日を判定できない。重要なお知らせにごみ関連なし",
+      "known_urls": [],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "nasu": {
+      "label": "那須町",
+      "check_url": "https://www.town.nasu.lg.jp/",
+      "check_note": "トップに新着一覧が出ず巡回不可（RSS: rss/rss10-1204020.xml は未確認）。ごみ関連の新着は確認できず",
+      "known_urls": [],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "hayashima": {
+      "label": "早島町",
+      "check_url": "https://www.town.hayashima.lg.jp/soshiki/jogesuido/gyomu/gomi/katei_gomi/",
+      "check_note": "トップは503。ごみ一覧に日付なし。5731（2026-06-02更新・収集車火災）は2か月超のため未反映",
+      "known_urls": [
+        "https://www.town.hayashima.lg.jp/soshiki/jogesuido/gyomu/gomi/katei_gomi/5731.html"
+      ],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "showa_gunma": {
+      "label": "昭和村（群馬）",
+      "check_url": "https://www.vill.showa.gunma.jp/kurashi/kurashi/gomi/",
+      "check_note": "新着一覧が特定できず、ごみカテゴリから確認。直近2か月の新着なし",
+      "known_urls": [
+        "https://www.vill.showa.gunma.jp/kurashi/kurashi/gomi/2026-0427-0920-24.html"
+      ],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "shinto": {
+      "label": "榛東村",
+      "check_url": "https://www.vill.shinto.gunma.jp/viewer/list-notice.html?id=1",
+      "known_urls": [
+        "https://www.vill.shinto.gunma.jp/life/000034/000035/p001493.html"
+      ],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "toyoyama": {
+      "label": "豊山町",
+      "check_url": "https://www.town.toyoyama.lg.jp/kurashi/sigen/index.html",
+      "check_note": "日付付き一覧なし。新着は確認できず",
+      "known_urls": [],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "ushiku": {
+      "label": "牛久市",
+      "check_url": "https://www.city.ushiku.lg.jp/news.php?type=0",
+      "known_urls": [
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page014796.html",
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page011149.html"
+      ],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "tomi": {
+      "label": "東御市",
+      "check_url": "https://www.city.tomi.nagano.jp/category/gomi/",
+      "check_note": "ごみ一覧に日付なし。新着判定不可",
+      "known_urls": [],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "takahagi": {
+      "label": "高萩市",
+      "check_url": "https://www.city.takahagi.ibaraki.jp/kurashi/gomi_recycle/",
+      "check_note": "ごみ一覧に日付なし。既存noticesの2件以外に新着は確認できず",
+      "known_urls": [
+        "https://www.city.takahagi.ibaraki.jp/kurashi/gomi_recycle/page008052.html",
+        "https://www.city.takahagi.ibaraki.jp/kurashi/gomi_recycle/page007958.html"
+      ],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "tateyama": {
+      "label": "館山市",
+      "check_url": "https://www.city.tateyama.chiba.jp/kurashi/cate000085.html",
+      "check_note": "日付付きの新着一覧なし。新着判定不可",
+      "known_urls": [],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "watari": {
+      "label": "亘理町",
+      "check_url": "https://www.town.watari.miyagi.jp/",
+      "check_note": "ごみ関連は令和9年度収集カレンダー広告募集のみ（対象外）",
+      "known_urls": [
+        "https://www.town.watari.miyagi.jp/life/detail.php?content=2221"
+      ],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
+    "takanezawa": {
+      "label": "高根沢町",
+      "check_url": "https://www.town.takanezawa.tochigi.jp/life/gomi/",
+      "known_urls": [
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-1009-1500-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-1007-1357-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-0727-0956-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-0715-0835-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-0714-0853-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-0520-1716-83.html"
+      ],
+      "last_checked": "2026-11-29T12:00:00+09:00"
+    },
     "aikawa": {
       "label": "愛川町",
       "check_url": "https://www.town.aikawa.kanagawa.jp/news_ichiran.html",
