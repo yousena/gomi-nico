@@ -190,6 +190,108 @@
         "https://www.city.toda.saitama.jp/soshiki/212/kankyo-cl-henkoutodoke.html"
       ],
       "last_checked": "2026-10-22T09:00:00+09:00"
+    },
+    "hayashima": {
+      "label": "早島町",
+      "check_url": "https://www.town.hayashima.lg.jp/news_list.html",
+      "known_urls": [],
+      "check_note": "新着情報一覧は「現在、新着情報はございません」表示（ページ更新2023-03）。ごみ関連の新着なし。",
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "higashiagatsuma": {
+      "label": "東吾妻町",
+      "check_url": "https://www.town.higashiagatsuma.gunma.jp/www/genre/1202933047658/index.html",
+      "known_urls": [],
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "higashiura": {
+      "label": "東浦町",
+      "check_url": "https://www.town.aichi-higashiura.lg.jp/juyo/index.html",
+      "known_urls": [
+        "https://www.town.aichi-higashiura.lg.jp/juyo/16501.html",
+        "https://www.town.aichi-higashiura.lg.jp/juyo/16407.html"
+      ],
+      "check_note": "重要なお知らせ一覧に日付表示なし。ごみ関連の2件（指定ごみ袋の在庫・資源物の持ち去り、2026-06頃）は直近2か月の範囲外のため未反映。",
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "hitachiota": {
+      "label": "常陸太田市",
+      "check_url": "https://www.city.hitachiota.ibaraki.jp/news.php?type=0",
+      "known_urls": [
+        "https://www.city.hitachiota.ibaraki.jp/kurashi/news/page011421.html",
+        "https://www.city.hitachiota.ibaraki.jp/kurashi/gomi-kankyo/pet-animal/page003242.html"
+      ],
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "hokota": {
+      "label": "鉾田市",
+      "check_url": "https://www.city.hokota.lg.jp/news.php?type=0",
+      "known_urls": [
+        "https://www.city.hokota.lg.jp/page/page007543.html",
+        "https://www.city.hokota.lg.jp/page/page004729.html",
+        "https://www.city.hokota.lg.jp/page/page007194.html"
+      ],
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "ibaraki_machi": {
+      "label": "茨城町",
+      "check_url": "https://www.town.ibaraki.lg.jp/viewer/list-notice.html?idSubTop=1&id=1",
+      "known_urls": [],
+      "check_note": "トップページの抜粋にごみ関連の新着なし。お知らせ一覧（145件）の個別確認は未実施。",
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "ichikai": {
+      "label": "市貝町",
+      "check_url": "https://www.town.ichikai.tochigi.jp/alllist/whatsnew",
+      "known_urls": [
+        "https://www.town.ichikai.tochigi.jp/info/2154"
+      ],
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "ichikawamisato": {
+      "label": "市川三郷町",
+      "check_url": "https://www.town.ichikawamisato.yamanashi.jp/01news/index.html",
+      "known_urls": [
+        "https://www.town.ichikawamisato.yamanashi.jp/02topics/2026-0601-1837-23.html"
+      ],
+      "check_note": "新着5件にごみ関連なし。トピックスの指定ごみ袋のお願い（6月）は範囲外のため未反映。",
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "ikeda_gifu": {
+      "label": "池田町",
+      "check_url": "https://www.town.gifu-ikeda.lg.jp/news/0001.html",
+      "known_urls": [
+        "https://www.town.gifu-ikeda.lg.jp/0000001057.html"
+      ],
+      "check_note": "2026-11-26『町民カレンダー（ごみの収集日）を更新』は、既存お知らせで案内済みの収集計画の更新とみられ未反映。内容の確認は未実施。",
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "inashiki": {
+      "label": "稲敷市",
+      "check_url": "https://www.city.inashiki.lg.jp/news.php",
+      "known_urls": [
+        "https://www.city.inashiki.lg.jp/page/page011446.html"
+      ],
+      "check_note": "直近2か月にごみ関連なし。2026-07-30の廃食用油拠点回収は範囲外のため未反映。",
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "ishioka": {
+      "label": "石岡市",
+      "check_url": "https://www.city.ishioka.lg.jp/news.php?type=0",
+      "known_urls": [
+        "https://www.city.ishioka.lg.jp/shigoto_sangyo_machi/anshinanzen_machizukuri/page013248.html"
+      ],
+      "check_note": "直近2か月にごみ関連なし（インクカートリッジ回収は犯罪被害者支援目的のため対象外）。",
+      "last_checked": "2026-12-01T12:00:00+09:00"
+    },
+    "isumi": {
+      "label": "いすみ市",
+      "check_url": "https://www.city.isumi.lg.jp/gyosei/index.html",
+      "known_urls": [
+        "https://www.city.isumi.lg.jp/soshikikarasagasu/kankyosuidoka/kurashi_tetsuzuki/1/1/1354.html"
+      ],
+      "check_note": "9月の収集日変更は既存お知らせで反映済み。",
+      "last_checked": "2026-12-01T12:00:00+09:00"
     }
   }
 }
