@@ -190,6 +190,108 @@
         "https://www.city.toda.saitama.jp/soshiki/212/kankyo-cl-henkoutodoke.html"
       ],
       "last_checked": "2026-10-22T09:00:00+09:00"
+    },
+    "ranzan": {
+      "label": "嵐山町",
+      "check_url": "https://www.town.ranzan.saitama.jp/category/1-5-0-0-0-0-0-0-0-0.html",
+      "check_note": "トップに新着一覧URLが見当たらず、ごみカテゴリページを巡回先とした。直近2か月のごみ関連の新着なし",
+      "known_urls": [],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "nasu": {
+      "label": "那須町",
+      "check_url": "https://www.town.nasu.lg.jp/",
+      "check_note": "新着一覧ページを特定できず（RSSも項目なし）。トップページ上にごみ関連の新着は無かった。要・巡回先の再特定",
+      "known_urls": [],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "hayashima": {
+      "label": "早島町",
+      "check_url": "https://www.town.hayashima.lg.jp/news_list.html",
+      "known_urls": [],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "showa_gunma": {
+      "label": "昭和村",
+      "check_url": "https://www.vill.showa.gunma.jp/kurashi/kurashi/gomi/",
+      "check_note": "新着一覧を特定できず、ごみカテゴリ一覧を巡回。直近の追加は2026-04-27の土砂条例のみ（ごみ収集には無関係）",
+      "known_urls": [
+        "https://www.vill.showa.gunma.jp/kurashi/kurashi/gomi/2026-0427-0920-24.html"
+      ],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "shinto": {
+      "label": "榛東村",
+      "check_url": "https://www.vill.shinto.gunma.jp/viewer/list-notice.html?id=1",
+      "check_note": "新着10件を確認（〜2026-12-03）、ごみ関連なし。全46件のうち2ページ目以降は未確認",
+      "known_urls": [],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "toyoyama": {
+      "label": "豊山町",
+      "check_url": "https://www.town.toyoyama.lg.jp/newslist.html",
+      "known_urls": [],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "ushiku": {
+      "label": "牛久市",
+      "check_url": "https://www.city.ushiku.lg.jp/news.php?type=0",
+      "known_urls": [
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page014796.html",
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page011149.html",
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page013015.html",
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/crean-center/page013280.html",
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page010841.html"
+      ],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "tomi": {
+      "label": "東御市",
+      "check_url": "https://www.city.tomi.nagano.jp/contents/newinfo/index.html",
+      "known_urls": [
+        "https://www.city.tomi.nagano.jp/category/biomass/151921.html"
+      ],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "takahagi": {
+      "label": "高萩市",
+      "check_url": "https://www.city.takahagi.ibaraki.jp/",
+      "check_note": "新着一覧URLは未特定（トップページの新着欄を確認）",
+      "known_urls": [
+        "https://www.city.takahagi.ibaraki.jp/kurashi/page008486.html"
+      ],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "tateyama": {
+      "label": "館山市",
+      "check_url": "https://www.city.tateyama.chiba.jp/news.html",
+      "known_urls": [
+        "https://www.city.tateyama.chiba.jp/kankyou-center/page100057.html"
+      ],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "watari": {
+      "label": "亘理町",
+      "check_url": "https://www.town.watari.miyagi.jp/news/",
+      "check_note": "新着にごみ関連なし。令和9年度カレンダー広告募集（content=2221）は対象外と判断",
+      "known_urls": [
+        "https://www.town.watari.miyagi.jp/life/detail.php?content=2221"
+      ],
+      "last_checked": "2026-12-06T14:00:00+09:00"
+    },
+    "takanezawa": {
+      "label": "高根沢町",
+      "check_url": "https://www.town.takanezawa.tochigi.jp/life/gomi/",
+      "check_note": "ごみカテゴリ一覧を巡回（新着一覧は未特定）",
+      "known_urls": [
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-1009-1500-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-1007-1357-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-0727-0956-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-0715-0835-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-0714-0853-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-0520-1716-83.html"
+      ],
+      "last_checked": "2026-12-06T14:00:00+09:00"
     }
   }
 }
