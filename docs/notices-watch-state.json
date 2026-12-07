@@ -190,6 +190,92 @@
         "https://www.city.toda.saitama.jp/soshiki/212/kankyo-cl-henkoutodoke.html"
       ],
       "last_checked": "2026-10-22T09:00:00+09:00"
+    },
+    "ranzan": {
+      "label": "嵐山町",
+      "check_url": "https://www.town.ranzan.saitama.jp/category/1-5-0-0-0-0-0-0-0-0.html",
+      "known_urls": [
+        "https://www.town.ranzan.saitama.jp/0000006015.html",
+        "https://www.town.ranzan.saitama.jp/0000008037.html"
+      ],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "nasu": {
+      "label": "那須町",
+      "check_url": "https://www.town.nasu.lg.jp/",
+      "check_note": "お知らせ一覧のURLを特定できず（トップはRSS rss/rss10-1204020.xml あり）。ごみカテゴリURLは404。次回、一覧ページを探すこと",
+      "known_urls": [],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "hayashima": {
+      "label": "早島町",
+      "check_url": "https://www.town.hayashima.lg.jp/soshiki/jogesuido/gyomu/gomi/",
+      "known_urls": [],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "showa_gunma": {
+      "label": "昭和村",
+      "check_url": "https://www.vill.showa.gunma.jp/kurashi/kurashi/gomi/",
+      "known_urls": [],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "shinto": {
+      "label": "榛東村",
+      "check_url": "https://www.vill.shinto.gunma.jp/life/000034/000035/",
+      "check_note": "ごみカテゴリページに日付表示なし。新着判定が困難",
+      "known_urls": [],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "toyoyama": {
+      "label": "豊山町",
+      "check_url": "https://www.town.toyoyama.lg.jp/kurashi/sigen/index.html",
+      "known_urls": [],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "ushiku": {
+      "label": "牛久市",
+      "check_url": "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/",
+      "check_note": "カテゴリページに個別の日付表示なし。新着判定が困難",
+      "known_urls": [
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page011149.html"
+      ],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "tomi": {
+      "label": "東御市",
+      "check_url": "https://www.city.tomi.nagano.jp/category/gomi/",
+      "check_note": "カテゴリ一覧に日付表示なし。新着判定が困難",
+      "known_urls": [],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "takahagi": {
+      "label": "高萩市",
+      "check_url": "https://www.city.takahagi.ibaraki.jp/kurashi/gomi_recycle/",
+      "known_urls": [],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "tateyama": {
+      "label": "館山市",
+      "check_url": "https://www.city.tateyama.chiba.jp/kurashi/cate000085.html",
+      "check_note": "ごみ・リサイクルカテゴリに日付表示なし。新着判定が困難",
+      "known_urls": [],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "watari": {
+      "label": "亘理町",
+      "check_url": "https://www.town.watari.miyagi.jp/life/detail.php?content=221",
+      "known_urls": [],
+      "last_checked": "2026-12-07T13:10:00+09:00"
+    },
+    "takanezawa": {
+      "label": "高根沢町",
+      "check_url": "https://www.town.takanezawa.tochigi.jp/life/gomi/",
+      "known_urls": [
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-1009-1500-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-1007-1357-83.html",
+        "https://www.town.takanezawa.tochigi.jp/life/gomi/2026-0727-0956-83.html"
+      ],
+      "last_checked": "2026-12-07T13:10:00+09:00"
     }
   }
 }
