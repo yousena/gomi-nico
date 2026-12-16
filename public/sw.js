@@ -5,6 +5,7 @@
 
 const CACHE_NAME   = 'gomi-nico-v270';
 const CACHE_NAME   = 'gomi-nico-v268';
+const CACHE_NAME   = 'gomi-nico-v269';
 const SHELL_ASSETS = [
   '/shiki/',
   '/shiki/index.html',
