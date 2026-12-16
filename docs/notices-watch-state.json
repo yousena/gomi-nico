@@ -6,7 +6,7 @@
       "check_url": "https://www.town.hayashima.lg.jp/news_list.html",
       "check_note": "トップページに新着一覧のごみ関連項目なし（ごみの出し方分け方ナビのみ）。専用のお知らせ一覧は未特定",
       "known_urls": [],
-      "last_checked": "2026-12-14T13:00:00+09:00"
+      "last_checked": "2026-12-15T13:00:00+09:00"
     },
     "higashiagatsuma": {
       "label": "東吾妻町",
@@ -296,62 +296,66 @@
     "ranzan": {
       "label": "嵐山町",
       "check_url": "https://www.town.ranzan.saitama.jp/",
-      "check_note": "新着一覧ページ未特定。トップの日付付きお知らせのみ確認（直近のごみ関連なし）",
+      "check_note": "新着一覧URL未特定。トップページの新着のみ確認（直近2か月でごみ関連なし）",
       "known_urls": [],
-      "last_checked": "2026-12-12T12:00:00+09:00"
+      "last_checked": "2026-12-15T13:00:00+09:00"
     },
     "nasu": {
       "label": "那須町",
       "check_url": "https://www.town.nasu.lg.jp/",
-      "check_note": "トップページから新着一覧を取得できず（RSSのみ）。お知らせ一覧URLの特定が必要",
+      "check_note": "トップに新着一覧なし、RSSも空。お知らせ一覧URLの特定が必要",
       "known_urls": [],
-      "last_checked": "2026-12-12T12:00:00+09:00"
+      "last_checked": "2026-12-15T13:00:00+09:00"
     },
     "showa_gunma": {
-      "label": "昭和村",
+      "label": "昭和村（群馬）",
       "check_url": "https://www.vill.showa.gunma.jp/",
-      "check_note": "check_urlは暫定。トップページから新着一覧を取得できず。お知らせ一覧URLの特定が必要",
+      "check_note": "トップに新着一覧が表示されず取得不可。お知らせ一覧URLの特定が必要",
       "known_urls": [],
-      "last_checked": "2026-12-12T12:00:00+09:00"
+      "last_checked": "2026-12-15T13:00:00+09:00"
     },
     "shinto": {
       "label": "榛東村",
       "check_url": "https://www.vill.shinto.gunma.jp/viewer/list-notice.html?id=1",
       "known_urls": [
-        "https://www.vill.shinto.gunma.jp/life/000034/000035/p001493.html"
+        "https://www.vill.shinto.gunma.jp/life/000034/000035/p001531.html"
       ],
-      "last_checked": "2026-12-12T12:00:00+09:00",
-      "check_note": "新着10件を確認（〜2026-12-03）、ごみ関連なし。全46件のうち2ページ目以降は未確認"
+      "last_checked": "2026-12-15T13:00:00+09:00",
+      "check_note": "一覧ページ自体は直接取得できず（404）、トップ経由で確認。食品ロス啓発（2026-12-03）は収集ルールに関係せず反映せず"
     },
     "toyoyama": {
       "label": "豊山町",
       "check_url": "https://www.town.toyoyama.lg.jp/newslist.html",
-      "check_note": "日付付き一覧なし。新着は確認できず",
-      "known_urls": [],
-      "last_checked": "2026-12-12T12:00:00+09:00"
+      "check_note": "コンタクトレンズケース回収（2026-12-07）は詳細未確認のため反映せず",
+      "known_urls": [
+        "https://www.town.toyoyama.lg.jp/kurashi/sigen/1007929/1006004.html",
+        "https://www.town.toyoyama.lg.jp/kurashi/sigen/1007930/1008228.html"
+      ],
+      "last_checked": "2026-12-15T13:00:00+09:00"
     },
     "ushiku": {
       "label": "牛久市",
       "check_url": "https://www.city.ushiku.lg.jp/news.php?type=0",
-      "known_urls": [],
-      "last_checked": "2026-12-12T12:00:00+09:00",
+      "known_urls": [
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page014796.html",
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page011149.html"
+      ],
+      "last_checked": "2026-12-15T13:00:00+09:00",
       "check_note": "トップページ（/）は接続できなかったが、ごみ・リサイクルのニュースページは取得可。"
     },
     "tomi": {
       "label": "東御市",
       "check_url": "https://www.city.tomi.nagano.jp/contents/newinfo/index.html",
-      "check_note": "新着一覧に日付が出ず2か月判定が難しい。ごみ関連の新着は確認できず",
+      "check_note": "一覧に日付表示がなく期間絞り込み不可。ごみ関連項目なし",
       "known_urls": [],
-      "last_checked": "2026-12-12T12:00:00+09:00"
+      "last_checked": "2026-12-15T13:00:00+09:00"
     },
     "takahagi": {
       "label": "高萩市",
       "check_url": "https://www.city.takahagi.ibaraki.jp/update.php",
       "check_note": "一般廃棄物処理基本計画（案）パブコメ（2026-12-04〜12-17）は提出方法等が不明確のため反映せず",
-      "known_urls": [
-        "https://www.city.takahagi.ibaraki.jp/kurashi/news/page008486.html"
-      ],
-      "last_checked": "2026-12-12T12:00:00+09:00"
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
     },
     "tateyama": {
       "label": "館山市",
@@ -360,23 +364,21 @@
       "known_urls": [
         "https://www.city.tateyama.chiba.jp/kankyou-center/page100057.html"
       ],
-      "last_checked": "2026-12-12T12:00:00+09:00"
+      "last_checked": "2026-12-15T13:00:00+09:00"
     },
     "watari": {
       "label": "亘理町",
       "check_url": "https://www.town.watari.miyagi.jp/news/",
       "check_note": "令和9年度カレンダー広告募集（日付不明）のみ確認。反映せず",
-      "known_urls": [
-        "https://www.town.watari.miyagi.jp/life/detail.php?content=2221"
-      ],
-      "last_checked": "2026-12-12T12:00:00+09:00"
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
     },
     "takanezawa": {
       "label": "高根沢町",
       "check_url": "https://www.town.takanezawa.tochigi.jp/",
-      "check_note": "トップに新庁舎関連のみ。お知らせ一覧URLの特定が必要",
+      "check_note": "トップからお知らせ一覧を特定できず。ごみ関連の新着確認不可",
       "known_urls": [],
-      "last_checked": "2026-12-12T12:00:00+09:00"
+      "last_checked": "2026-12-15T13:00:00+09:00"
     }
   }
 }
