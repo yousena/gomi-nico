@@ -9,7 +9,6 @@
   "official_url": "https://www.city.tateyama.chiba.jp/kankyou/page100017.html",
   "official_url_label": "館山市役所（家庭ごみ収集カレンダー・ごみ分別チラシ）",
   "citation_date": "2026年9月",
-  "cityLogo": null,
   "seo": {
     "title": "館山市のごみ収集日・分別と出し方｜ごみニコ",
     "description": "千葉県館山市のごみ収集日をカレンダーで確認、品目名で分別と出し方もすぐ検索。市内10地区ごとに収集曜日が異なります。燃せるごみは週2回、粗大ごみ・金属類・ガラス類・古紙類は月数回。無料・登録不要。",
@@ -34,7 +33,7 @@
       {
         "name": "館山市のガラス類はいつ、どう出しますか？",
         "text": "空きびん・ガラス製品・陶器類（茶碗・皿・植木鉢など）は、粗大ごみ・金属類とは別の週（目安として第1・3週）に透明・半透明袋に入れて出します。びんはキャップを取り、中身を空にして汚れがあれば洗ってください。割れたガラスは紙などで包み「キケン」と表示してください。"
-        },
+      },
       {
         "name": "館山市のプラスチック製容器包装・古紙類はいつ出せますか？",
         "text": "プラマークが表示されたプラスチック製容器包装は毎週、透明・半透明袋に入れて出せます。新聞・雑誌（雑紙）・ダンボール・飲料用紙パックの古紙類は月2回、地区で決まった曜日にひもで縛って（紙パックは透明・半透明袋でも可）出してください。"
@@ -46,117 +45,547 @@
     ]
   },
   "area_groups": [
-    { "label": "館山地区（館山・上真倉・下真倉・沼・宮城・笠名・大賀・富士見）", "keys": ["tateyama_ku"] },
-    { "label": "北条地区（北条・新宿・長須賀・八幡・湊・高井・上野原・北条正木ほか）", "keys": ["hojo"] },
-    { "label": "那古地区（那古・正木・亀ヶ原・小原ほか）", "keys": ["nako"] },
-    { "label": "船形地区（船形・川名）", "keys": ["funakata"] },
-    { "label": "西岬地区（香・塩見・浜田・早物・見物・加賀名・波左間ほか）", "keys": ["nishizaki"] },
-    { "label": "神戸地区（大神宮・中里・竜岡・犬石・佐野・藤原・洲宮ほか）", "keys": ["kanbe"] },
-    { "label": "富崎地区（布良・相浜・大神宮の一部）", "keys": ["tomisaki"] },
-    { "label": "豊房地区（東長田・西長田・大戸・出野尾・岡田・南条ほか）", "keys": ["toyofusa"] },
-    { "label": "館野地区（大網・安布里・山本・国分・稲・腰越・広瀬）", "keys": ["tateno"] },
-    { "label": "九重地区（宝貝・水岡・安東・二子・薗・水玉・大井・竹原・江田）", "keys": ["kokonoe"] }
+    {
+      "label": "館山地区（館山・上真倉・下真倉・沼・宮城・笠名・大賀・富士見）",
+      "keys": [
+        "tateyama_ku"
+      ]
+    },
+    {
+      "label": "北条地区（北条・新宿・長須賀・八幡・湊・高井・上野原・北条正木ほか）",
+      "keys": [
+        "hojo"
+      ]
+    },
+    {
+      "label": "那古地区（那古・正木・亀ヶ原・小原ほか）",
+      "keys": [
+        "nako"
+      ]
+    },
+    {
+      "label": "船形地区（船形・川名）",
+      "keys": [
+        "funakata"
+      ]
+    },
+    {
+      "label": "西岬地区（香・塩見・浜田・早物・見物・加賀名・波左間ほか）",
+      "keys": [
+        "nishizaki"
+      ]
+    },
+    {
+      "label": "神戸地区（大神宮・中里・竜岡・犬石・佐野・藤原・洲宮ほか）",
+      "keys": [
+        "kanbe"
+      ]
+    },
+    {
+      "label": "富崎地区（布良・相浜・大神宮の一部）",
+      "keys": [
+        "tomisaki"
+      ]
+    },
+    {
+      "label": "豊房地区（東長田・西長田・大戸・出野尾・岡田・南条ほか）",
+      "keys": [
+        "toyofusa"
+      ]
+    },
+    {
+      "label": "館野地区（大網・安布里・山本・国分・稲・腰越・広瀬）",
+      "keys": [
+        "tateno"
+      ]
+    },
+    {
+      "label": "九重地区（宝貝・水岡・安東・二子・薗・水玉・大井・竹原・江田）",
+      "keys": [
+        "kokonoe"
+      ]
+    }
   ],
   "areas": {
     "tateyama_ku": {
       "name": "館山地区",
-      "moeru": [2, 5],
-      "shigen-pla": [1],
-      "sodai": { "day": 1, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 1, "weeks": [2, 4, 5] },
-      "pet": { "day": 1, "weeks": [2, 4, 5] },
-      "glass": { "day": 1, "weeks": [1, 3] },
-      "kami": { "day": 4, "weeks": [1, 3] }
+      "moeru": [
+        2,
+        5
+      ],
+      "shigen-pla": [
+        1
+      ],
+      "sodai": {
+        "day": 1,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 1,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 1,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 1,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 4,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     },
     "hojo": {
       "name": "北条地区",
-      "moeru": [1, 4],
-      "shigen-pla": [3],
-      "sodai": { "day": 3, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 3, "weeks": [2, 4, 5] },
-      "pet": { "day": 3, "weeks": [2, 4, 5] },
-      "glass": { "day": 3, "weeks": [1, 3] },
-      "kami": { "day": 2, "weeks": [1, 3] }
+      "moeru": [
+        1,
+        4
+      ],
+      "shigen-pla": [
+        3
+      ],
+      "sodai": {
+        "day": 3,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 3,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 3,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 3,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 2,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     },
     "nako": {
       "name": "那古地区",
-      "moeru": [3, 6],
-      "shigen-pla": [5],
-      "sodai": { "day": 5, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 5, "weeks": [2, 4, 5] },
-      "pet": { "day": 5, "weeks": [2, 4, 5] },
-      "glass": { "day": 5, "weeks": [1, 3] },
-      "kami": { "day": 1, "weeks": [1, 3] }
+      "moeru": [
+        3,
+        6
+      ],
+      "shigen-pla": [
+        5
+      ],
+      "sodai": {
+        "day": 5,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 5,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 5,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 5,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 1,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     },
     "funakata": {
       "name": "船形地区",
-      "moeru": [3, 6],
-      "shigen-pla": [4],
-      "sodai": { "day": 4, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 4, "weeks": [2, 4, 5] },
-      "pet": { "day": 4, "weeks": [2, 4, 5] },
-      "glass": { "day": 4, "weeks": [1, 3] },
-      "kami": { "day": 1, "weeks": [1, 3] }
+      "moeru": [
+        3,
+        6
+      ],
+      "shigen-pla": [
+        4
+      ],
+      "sodai": {
+        "day": 4,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 4,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 4,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 4,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 1,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     },
     "nishizaki": {
       "name": "西岬地区",
-      "moeru": [1, 4],
-      "shigen-pla": [2],
-      "sodai": { "day": 2, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 2, "weeks": [2, 4, 5] },
-      "pet": { "day": 2, "weeks": [2, 4, 5] },
-      "glass": { "day": 2, "weeks": [1, 3] },
-      "kami": { "day": 6, "weeks": [1, 3] }
+      "moeru": [
+        1,
+        4
+      ],
+      "shigen-pla": [
+        2
+      ],
+      "sodai": {
+        "day": 2,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 2,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 2,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 2,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 6,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     },
     "kanbe": {
       "name": "神戸地区",
-      "moeru": [1, 4],
-      "shigen-pla": [2],
-      "sodai": { "day": 2, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 2, "weeks": [2, 4, 5] },
-      "pet": { "day": 2, "weeks": [2, 4, 5] },
-      "glass": { "day": 2, "weeks": [1, 3] },
-      "kami": { "day": 5, "weeks": [1, 3] }
+      "moeru": [
+        1,
+        4
+      ],
+      "shigen-pla": [
+        2
+      ],
+      "sodai": {
+        "day": 2,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 2,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 2,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 2,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 5,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     },
     "tomisaki": {
       "name": "富崎地区",
-      "moeru": [3, 6],
-      "shigen-pla": [5],
-      "sodai": { "day": 5, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 5, "weeks": [2, 4, 5] },
-      "pet": { "day": 5, "weeks": [2, 4, 5] },
-      "glass": { "day": 5, "weeks": [1, 3] },
-      "kami": { "day": 2, "weeks": [1, 3] }
+      "moeru": [
+        3,
+        6
+      ],
+      "shigen-pla": [
+        5
+      ],
+      "sodai": {
+        "day": 5,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 5,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 5,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 5,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 2,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     },
     "toyofusa": {
       "name": "豊房地区",
-      "moeru": [2, 5],
-      "shigen-pla": [4],
-      "sodai": { "day": 4, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 4, "weeks": [2, 4, 5] },
-      "pet": { "day": 4, "weeks": [2, 4, 5] },
-      "glass": { "day": 4, "weeks": [1, 3] },
-      "kami": { "day": 3, "weeks": [1, 3] }
+      "moeru": [
+        2,
+        5
+      ],
+      "shigen-pla": [
+        4
+      ],
+      "sodai": {
+        "day": 4,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 4,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 4,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 4,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 3,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     },
     "tateno": {
       "name": "館野地区",
-      "moeru": [2, 5],
-      "shigen-pla": [6],
-      "sodai": { "day": 6, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 6, "weeks": [2, 4, 5] },
-      "pet": { "day": 6, "weeks": [2, 4, 5] },
-      "glass": { "day": 6, "weeks": [1, 3] },
-      "kami": { "day": 4, "weeks": [1, 3] }
+      "moeru": [
+        2,
+        5
+      ],
+      "shigen-pla": [
+        6
+      ],
+      "sodai": {
+        "day": 6,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 6,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 6,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 6,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 4,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     },
     "kokonoe": {
       "name": "九重地区",
-      "moeru": [3, 6],
-      "shigen-pla": [5],
-      "sodai": { "day": 5, "weeks": [2, 4, 5] },
-      "kinzoku_gb": { "day": 5, "weeks": [2, 4, 5] },
-      "pet": { "day": 5, "weeks": [2, 4, 5] },
-      "glass": { "day": 5, "weeks": [1, 3] },
-      "kami": { "day": 4, "weeks": [1, 3] }
+      "moeru": [
+        3,
+        6
+      ],
+      "shigen-pla": [
+        5
+      ],
+      "sodai": {
+        "day": 5,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "kinzoku_gb": {
+        "day": 5,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "pet": {
+        "day": 5,
+        "weeks": [
+          2,
+          4,
+          5
+        ]
+      },
+      "glass": {
+        "day": 5,
+        "weeks": [
+          1,
+          3
+        ]
+      },
+      "kami": {
+        "day": 4,
+        "weeks": [
+          1,
+          3
+        ]
+      }
     }
   },
   "categories": {
@@ -180,7 +609,11 @@
         "木枝・庭木は45L用の指定袋1枚を添えて束ねて出すこともできます",
         "シーツ等の布状のものは50cm角以下に、ホース等ひも状のものは50cm以下に切ってください"
       ],
-      "how_steps": ["指定ごみ袋に入れる", "口をしっかり縛る", "収集日当日の朝6時から8時30分までにごみ搬出場所へ"]
+      "how_steps": [
+        "指定ごみ袋に入れる",
+        "口をしっかり縛る",
+        "収集日当日の朝6時から8時30分までにごみ搬出場所へ"
+      ]
     },
     "sodai": {
       "label": "粗大ごみ",
@@ -203,7 +636,11 @@
         "処理券は一度貼ると貼り直せず、払い戻し・再発行もできません",
         "45リットルの袋に入る大きさ（約30cm×30cm×50cm以内）のものは、可燃性なら燃せるごみ、それ以外は金属類として処理券なしで出せます"
       ],
-      "how_steps": ["粗大ごみ処理券を購入する（取扱店または環境課）", "品目の見える場所に処理券を直接貼る", "地区の粗大ごみ収集日の朝8時30分までにごみ搬出場所へ"]
+      "how_steps": [
+        "粗大ごみ処理券を購入する（取扱店または環境課）",
+        "品目の見える場所に処理券を直接貼る",
+        "地区の粗大ごみ収集日の朝8時30分までにごみ搬出場所へ"
+      ]
     },
     "kinzoku_gb": {
       "label": "金属類",
@@ -223,7 +660,11 @@
         "包丁などの刃物類は紙などで包み、袋に「キケン」と表示してください",
         "小型充電式電池・ボタン電池は家電量販店等の回収協力店でも引き取りを行っています"
       ],
-      "how_steps": ["種類ごとに分ける", "透明・半透明袋に入れる", "地区の金属類収集日の朝8時30分までにごみ搬出場所へ"]
+      "how_steps": [
+        "種類ごとに分ける",
+        "透明・半透明袋に入れる",
+        "地区の金属類収集日の朝8時30分までにごみ搬出場所へ"
+      ]
     },
     "glass": {
       "label": "ガラス類",
@@ -240,7 +681,11 @@
       "tips": [
         "割れたガラス等が鋭利で危ない場合は紙などで包み、袋に「キケン」と表示してください"
       ],
-      "how_steps": ["キャップを外し中身を空にする（びん）", "透明・半透明袋に入れる", "地区のガラス類収集日の朝8時30分までにごみ搬出場所へ"]
+      "how_steps": [
+        "キャップを外し中身を空にする（びん）",
+        "透明・半透明袋に入れる",
+        "地区のガラス類収集日の朝8時30分までにごみ搬出場所へ"
+      ]
     },
     "shigen-pla": {
       "label": "プラスチック製容器包装",
@@ -257,7 +702,11 @@
       "tips": [
         "風で飛ばされないようにして出してください"
       ],
-      "how_steps": ["中身を空にして洗う", "透明・半透明袋に入れる", "毎週の収集日の朝8時30分までにごみ搬出場所へ"]
+      "how_steps": [
+        "中身を空にして洗う",
+        "透明・半透明袋に入れる",
+        "毎週の収集日の朝8時30分までにごみ搬出場所へ"
+      ]
     },
     "pet": {
       "label": "ペットボトル",
@@ -272,7 +721,11 @@
       "tips": [
         "風で飛ばされないようにして出してください"
       ],
-      "how_steps": ["キャップとラベルを外す", "中を洗って乾かし、つぶす", "地区のペットボトル収集日の朝8時30分までにごみ搬出場所へ"]
+      "how_steps": [
+        "キャップとラベルを外す",
+        "中を洗って乾かし、つぶす",
+        "地区のペットボトル収集日の朝8時30分までにごみ搬出場所へ"
+      ]
     },
     "kami": {
       "label": "古紙類・飲料用紙パック",
@@ -291,7 +744,10 @@
         "雨の日でも回収しますが、できるだけ次回に出してください",
         "紙パックの注ぎ口がプラスチック製の場合は切り離し、プラスチック製容器包装へ"
       ],
-      "how_steps": ["種類別にまとめてひもで縛る（紙パックは洗って開いて乾かす）", "月2回の地区の収集日の朝8時30分までにごみ搬出場所へ"]
+      "how_steps": [
+        "種類別にまとめてひもで縛る（紙パックは洗って開いて乾かす）",
+        "月2回の地区の収集日の朝8時30分までにごみ搬出場所へ"
+      ]
     },
     "unknown": {
       "label": "市で収集・処理できないもの",
@@ -312,111 +768,833 @@
     }
   },
   "garbage_db": [
-    { "name": "生ごみ", "category": "moeru", "note": "水気をよく切ってから出す", "tags": ["なまごみ", "だいどころごみ"] },
-    { "name": "貝がら", "category": "moeru", "note": "", "tags": ["かいがら"] },
-    { "name": "衣類", "category": "moeru", "note": "", "tags": ["いるい"] },
-    { "name": "履物", "category": "moeru", "note": "", "tags": ["はきもの"] },
-    { "name": "プラスチック製品（容器包装以外）", "category": "moeru", "note": "プランター・バケツ・ディスク類など。プラマークがあるものはプラスチック製容器包装へ", "tags": ["ぷらすちっくせいひん"] },
-    { "name": "カセットテープ", "category": "moeru", "note": "", "tags": ["かせっとてーぷ"] },
-    { "name": "ゴム製品", "category": "moeru", "note": "", "tags": ["ごむせいひん"] },
-    { "name": "皮製品（革製品）", "category": "moeru", "note": "", "tags": ["かわせいひん"] },
-    { "name": "木の枝・庭木", "category": "moeru", "note": "長さ50cm以下、太さ・厚さ5cm以下に束ねる", "tags": ["きのえだ", "にわき"] },
-    { "name": "草", "category": "moeru", "note": "", "tags": ["くさ"] },
-    { "name": "紙くず", "category": "moeru", "note": "", "tags": ["かみくず"] },
-    { "name": "ティッシュペーパー", "category": "moeru", "note": "古紙類には出せません", "tags": ["てぃっしゅぺーぱー"] },
-    { "name": "トイレットペーパーの芯", "category": "moeru", "note": "古紙類には出せません", "tags": ["といれっとぺーぱーのしん"] },
-    { "name": "紙おむつ", "category": "moeru", "note": "", "tags": ["かみおむつ", "おむつ"], "source": "estimated" },
-    { "name": "割り箸", "category": "moeru", "note": "", "tags": ["わりばし"], "source": "estimated" },
-    { "name": "かばん", "category": "moeru", "note": "", "tags": ["かばん"], "source": "estimated" },
-    { "name": "なべ", "category": "kinzoku_gb", "note": "透明・半透明袋に入れて出す", "tags": ["なべ"] },
-    { "name": "やかん", "category": "kinzoku_gb", "note": "", "tags": ["やかん"] },
-    { "name": "小型家電製品", "category": "kinzoku_gb", "note": "電子レンジ・炊飯器等。家電リサイクル法対象4品目は除く", "tags": ["こがたかでんせいひん"] },
-    { "name": "鏡", "category": "kinzoku_gb", "note": "", "tags": ["かがみ"] },
-    { "name": "傘", "category": "kinzoku_gb", "note": "", "tags": ["かさ"] },
-    { "name": "電球", "category": "kinzoku_gb", "note": "水銀を使用していないもの", "tags": ["でんきゅう"] },
-    { "name": "スプレー缶", "category": "kinzoku_gb", "note": "ペンキスプレー缶を除く。中身を使い切り、穴をあけずに出す", "tags": ["すぷれーかん"] },
-    { "name": "空き缶", "category": "kinzoku_gb", "note": "中身を空にして出す", "tags": ["あきかん"] },
-    { "name": "乾電池", "category": "kinzoku_gb", "note": "アルカリ・マンガン・リチウム・ニッケル水素・ニカド・ボタン電池等", "tags": ["かんでんち"] },
-    { "name": "蛍光管", "category": "kinzoku_gb", "note": "長さを問わず金属類で出す", "tags": ["けいこうかん"] },
-    { "name": "体温計（水銀使用）", "category": "kinzoku_gb", "note": "", "tags": ["たいおんけい"] },
-    { "name": "包丁", "category": "kinzoku_gb", "note": "紙などで包み、袋に「キケン」と表示する", "tags": ["ほうちょう"] },
-    { "name": "空きびん", "category": "glass", "note": "キャップを取り、中身を空にして出す", "tags": ["あきびん"] },
-    { "name": "茶碗・皿", "category": "glass", "note": "令和5年4月からガラス類区分", "tags": ["ちゃわん", "さら"] },
-    { "name": "土鍋", "category": "glass", "note": "", "tags": ["どなべ"] },
-    { "name": "植木鉢", "category": "glass", "note": "", "tags": ["うえきばち"] },
-    { "name": "せともの", "category": "glass", "note": "", "tags": ["せともの"] },
-    { "name": "ペットボトル", "category": "pet", "note": "キャップ・ラベルを外し、洗って乾かし、つぶして出す", "tags": ["ぺっとぼとる"] },
-    { "name": "食品トレイ", "category": "shigen-pla", "note": "プラマークがあるもの。汚れの落とせないものは燃せるごみへ", "tags": ["しょくひんとれい"] },
-    { "name": "カップ・パック類", "category": "shigen-pla", "note": "プラマークがあるもの", "tags": ["かっぷ", "ぱっく"] },
-    { "name": "ラップ類", "category": "shigen-pla", "note": "", "tags": ["らっぷ"] },
-    { "name": "果物のネット", "category": "shigen-pla", "note": "", "tags": ["くだもののねっと"] },
-    { "name": "ペットボトルのふた", "category": "shigen-pla", "note": "", "tags": ["ぺっとぼとるのふた"] },
-    { "name": "発泡スチロール", "category": "shigen-pla", "note": "細かく砕いてから袋に入れる", "tags": ["はっぽうすちろーる"] },
-    { "name": "新聞紙", "category": "kami", "note": "ひもで縛る。新聞販売店の袋でも可", "tags": ["しんぶんし"] },
-    { "name": "雑誌・雑紙", "category": "kami", "note": "ひもで縛る", "tags": ["ざっし", "ざつがみ"] },
-    { "name": "チラシ", "category": "kami", "note": "雑誌・雑紙と一緒にまとめる", "tags": ["ちらし"] },
-    { "name": "ダンボール", "category": "kami", "note": "ひもで縛る", "tags": ["だんぼーる"] },
-    { "name": "牛乳パック", "category": "kami", "note": "開いて洗い、乾かしてから出す", "tags": ["ぎゅうにゅうぱっく"] },
-    { "name": "飲料用紙パック", "category": "kami", "note": "内側にアルミが貼ってあるものは対象外（燃せるごみへ）", "tags": ["いんりょうようかみぱっく"] },
-    { "name": "タンス", "category": "sodai", "note": "粗大ごみ処理券（500円）を貼って出す", "tags": ["たんす"] },
-    { "name": "机", "category": "sodai", "note": "", "tags": ["つくえ"] },
-    { "name": "ソファー", "category": "sodai", "note": "", "tags": ["そふぁー"] },
-    { "name": "本棚", "category": "sodai", "note": "", "tags": ["ほんだな"] },
-    { "name": "食器棚", "category": "sodai", "note": "", "tags": ["しょっきだな"] },
-    { "name": "テレビ台", "category": "sodai", "note": "テレビ本体は家電リサイクル法対象で別扱い", "tags": ["てれびだい"] },
-    { "name": "自転車", "category": "sodai", "note": "", "tags": ["じてんしゃ"] },
-    { "name": "じゅうたん", "category": "sodai", "note": "長さ2mまで", "tags": ["じゅうたん"] },
-    { "name": "物干し竿", "category": "sodai", "note": "2mまで", "tags": ["ものほしざお"] },
-    { "name": "ストーブ・ファンヒーター", "category": "sodai", "note": "石油・ガス・電気式。燃料は必ず抜き取る", "tags": ["すとーぶ", "ふぁんひーたー"] },
-    { "name": "こたつ", "category": "sodai", "note": "天板を含む", "tags": ["こたつ"] },
-    { "name": "扇風機", "category": "sodai", "note": "", "tags": ["せんぷうき"] },
-    { "name": "掃除機", "category": "sodai", "note": "", "tags": ["そうじき"] },
-    { "name": "布団", "category": "sodai", "note": "", "tags": ["ふとん"] },
-    { "name": "毛布", "category": "sodai", "note": "5枚まで", "tags": ["もうふ"] },
-    { "name": "座布団", "category": "sodai", "note": "5枚まで", "tags": ["ざぶとん"] },
-    { "name": "ベッド", "category": "sodai", "note": "セミダブルまで。ダブル以上は清掃センターへ要相談", "tags": ["べっど"] },
-    { "name": "マットレス", "category": "sodai", "note": "セミダブルまで", "tags": ["まっとれす"] },
-    { "name": "トタン", "category": "sodai", "note": "金属製のみ。直径30cm・長さ2mまでに束ねる", "tags": ["とたん"] },
-    { "name": "テレビ", "category": "unknown", "note": "家電リサイクル法対象品。購入店・買い替え先の販売店等へ", "tags": ["てれび"] },
-    { "name": "冷蔵庫・冷凍庫", "category": "unknown", "note": "家電リサイクル法対象品", "tags": ["れいぞうこ", "れいとうこ"] },
-    { "name": "洗濯機・衣類乾燥機", "category": "unknown", "note": "家電リサイクル法対象品", "tags": ["せんたくき", "いるいかんそうき"] },
-    { "name": "エアコン", "category": "unknown", "note": "家電リサイクル法対象品", "tags": ["えあこん"] },
-    { "name": "パソコン", "category": "unknown", "note": "メーカーまたはパソコン3R推進協会（03-5282-7685）へ", "tags": ["ぱそこん"] },
-    { "name": "タイヤ", "category": "unknown", "note": "市で収集・処理できません。販売店等へ", "tags": ["たいや"] },
-    { "name": "バッテリー", "category": "unknown", "note": "家電用を除く。市で収集・処理できません", "tags": ["ばってりー"] },
-    { "name": "消火器", "category": "unknown", "note": "ごみ搬出場所・清掃センターいずれにも出せません。販売店等へ", "tags": ["しょうかき"] },
-    { "name": "プロパンガスボンベ", "category": "unknown", "note": "市で収集・処理できません", "tags": ["ぷろぱんがすぼんべ"] },
-    { "name": "畳（断熱材入り）", "category": "unknown", "note": "清掃センターにも持ち込めません", "tags": ["たたみ"] },
-    { "name": "サーフボード", "category": "unknown", "note": "市で収集・処理できません", "tags": ["さーふぼーど"] },
-    { "name": "スノーボード", "category": "unknown", "note": "市で収集・処理できません", "tags": ["すのーぼーど"] },
-    { "name": "スキー板", "category": "unknown", "note": "市で収集・処理できません", "tags": ["すきーいた"] },
-    { "name": "注射針", "category": "unknown", "note": "市で収集・処理できません", "tags": ["ちゅうしゃばり"] },
-    { "name": "ゴルフクラブ・ゴルフバッグ", "category": "sodai", "note": "大型のものは粗大ごみ処理券（500円）を貼って出す。小型の部品は金属類へ", "tags": [] },
-    { "name": "生丸太", "category": "unknown", "note": "太さ10cm以上、または長さ2m以上のものは市で収集・処理できません", "tags": ["なままるた"] },
-    { "name": "雨どい", "category": "unknown", "note": "市で収集・処理できません", "tags": ["あまどい"] },
-    { "name": "水道管（塩ビ管）", "category": "unknown", "note": "市で収集・処理できません", "tags": ["すいどうかん", "えんびかん"] },
-    { "name": "ビニールトタン", "category": "unknown", "note": "市で収集・処理できません", "tags": [] },
-    { "name": "自動車部品", "category": "unknown", "note": "市で収集・処理できません", "tags": ["じどうしゃぶひん"] },
-    { "name": "耐火金庫", "category": "unknown", "note": "市で収集・処理できません", "tags": ["たいかきんこ"] },
-    { "name": "ステンレス製品・ホーロー製品", "category": "unknown", "note": "調理器具・物干し竿を除く。市で収集・処理できません", "tags": ["せいひん"] },
-    { "name": "除湿機", "category": "unknown", "note": "フロンを使用しているものは市で収集・処理できません", "tags": ["じょしつき"] },
-    { "name": "冷風機", "category": "unknown", "note": "フロンを使用しているものは市で収集・処理できません", "tags": ["れいふうき"] },
-    { "name": "農機具", "category": "unknown", "note": "市で収集・処理できません", "tags": ["のうきぐ"] },
-    { "name": "農業用ビニール", "category": "unknown", "note": "市で収集・処理できません", "tags": ["のうぎょうようびにーる"] },
-    { "name": "かわら", "category": "unknown", "note": "市で収集・処理できません", "tags": ["かわら"] },
-    { "name": "コンクリート", "category": "unknown", "note": "市で収集・処理できません", "tags": [] },
-    { "name": "ブロック", "category": "unknown", "note": "市で収集・処理できません", "tags": [] },
-    { "name": "ペンキ缶", "category": "unknown", "note": "空にしても市で収集・処理できません。販売店等へ", "tags": ["ぺんきかん"] },
-    { "name": "石", "category": "unknown", "note": "市で収集・処理できません", "tags": ["いし"] },
-    { "name": "砂", "category": "unknown", "note": "市で収集・処理できません", "tags": ["すな"] },
-    { "name": "薬品", "category": "unknown", "note": "市で収集・処理できません", "tags": ["やくひん"] },
-    { "name": "建築廃材", "category": "unknown", "note": "市で収集・処理できません", "tags": ["けんちくはいざい"] },
-    { "name": "浴槽", "category": "unknown", "note": "市で収集・処理できません", "tags": ["よくそう"] },
-    { "name": "土", "category": "unknown", "note": "市で収集・処理できません", "tags": ["つち"] }
+    {
+      "name": "生ごみ",
+      "category": "moeru",
+      "note": "水気をよく切ってから出す",
+      "tags": [
+        "なまごみ",
+        "だいどころごみ"
+      ]
+    },
+    {
+      "name": "貝がら",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "かいがら"
+      ]
+    },
+    {
+      "name": "衣類",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "いるい"
+      ]
+    },
+    {
+      "name": "履物",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "はきもの"
+      ]
+    },
+    {
+      "name": "プラスチック製品（容器包装以外）",
+      "category": "moeru",
+      "note": "プランター・バケツ・ディスク類など。プラマークがあるものはプラスチック製容器包装へ",
+      "tags": [
+        "ぷらすちっくせいひん"
+      ]
+    },
+    {
+      "name": "カセットテープ",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "かせっとてーぷ"
+      ]
+    },
+    {
+      "name": "ゴム製品",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "ごむせいひん"
+      ]
+    },
+    {
+      "name": "皮製品（革製品）",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "かわせいひん"
+      ]
+    },
+    {
+      "name": "木の枝・庭木",
+      "category": "moeru",
+      "note": "長さ50cm以下、太さ・厚さ5cm以下に束ねる",
+      "tags": [
+        "きのえだ",
+        "にわき"
+      ]
+    },
+    {
+      "name": "草",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "くさ"
+      ]
+    },
+    {
+      "name": "紙くず",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "かみくず"
+      ]
+    },
+    {
+      "name": "ティッシュペーパー",
+      "category": "moeru",
+      "note": "古紙類には出せません",
+      "tags": [
+        "てぃっしゅぺーぱー"
+      ]
+    },
+    {
+      "name": "トイレットペーパーの芯",
+      "category": "moeru",
+      "note": "古紙類には出せません",
+      "tags": [
+        "といれっとぺーぱーのしん"
+      ]
+    },
+    {
+      "name": "紙おむつ",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "かみおむつ",
+        "おむつ"
+      ],
+      "source": "estimated"
+    },
+    {
+      "name": "割り箸",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "わりばし"
+      ],
+      "source": "estimated"
+    },
+    {
+      "name": "かばん",
+      "category": "moeru",
+      "note": "",
+      "tags": [
+        "かばん"
+      ],
+      "source": "estimated"
+    },
+    {
+      "name": "なべ",
+      "category": "kinzoku_gb",
+      "note": "透明・半透明袋に入れて出す",
+      "tags": [
+        "なべ"
+      ]
+    },
+    {
+      "name": "やかん",
+      "category": "kinzoku_gb",
+      "note": "",
+      "tags": [
+        "やかん"
+      ]
+    },
+    {
+      "name": "小型家電製品",
+      "category": "kinzoku_gb",
+      "note": "電子レンジ・炊飯器等。家電リサイクル法対象4品目は除く",
+      "tags": [
+        "こがたかでんせいひん"
+      ]
+    },
+    {
+      "name": "鏡",
+      "category": "kinzoku_gb",
+      "note": "",
+      "tags": [
+        "かがみ"
+      ]
+    },
+    {
+      "name": "傘",
+      "category": "kinzoku_gb",
+      "note": "",
+      "tags": [
+        "かさ"
+      ]
+    },
+    {
+      "name": "電球",
+      "category": "kinzoku_gb",
+      "note": "水銀を使用していないもの",
+      "tags": [
+        "でんきゅう"
+      ]
+    },
+    {
+      "name": "スプレー缶",
+      "category": "kinzoku_gb",
+      "note": "ペンキスプレー缶を除く。中身を使い切り、穴をあけずに出す",
+      "tags": [
+        "すぷれーかん"
+      ]
+    },
+    {
+      "name": "空き缶",
+      "category": "kinzoku_gb",
+      "note": "中身を空にして出す",
+      "tags": [
+        "あきかん"
+      ]
+    },
+    {
+      "name": "乾電池",
+      "category": "kinzoku_gb",
+      "note": "アルカリ・マンガン・リチウム・ニッケル水素・ニカド・ボタン電池等",
+      "tags": [
+        "かんでんち"
+      ]
+    },
+    {
+      "name": "蛍光管",
+      "category": "kinzoku_gb",
+      "note": "長さを問わず金属類で出す",
+      "tags": [
+        "けいこうかん"
+      ]
+    },
+    {
+      "name": "体温計（水銀使用）",
+      "category": "kinzoku_gb",
+      "note": "",
+      "tags": [
+        "たいおんけい"
+      ]
+    },
+    {
+      "name": "包丁",
+      "category": "kinzoku_gb",
+      "note": "紙などで包み、袋に「キケン」と表示する",
+      "tags": [
+        "ほうちょう"
+      ]
+    },
+    {
+      "name": "空きびん",
+      "category": "glass",
+      "note": "キャップを取り、中身を空にして出す",
+      "tags": [
+        "あきびん"
+      ]
+    },
+    {
+      "name": "茶碗・皿",
+      "category": "glass",
+      "note": "令和5年4月からガラス類区分",
+      "tags": [
+        "ちゃわん",
+        "さら"
+      ]
+    },
+    {
+      "name": "土鍋",
+      "category": "glass",
+      "note": "",
+      "tags": [
+        "どなべ"
+      ]
+    },
+    {
+      "name": "植木鉢",
+      "category": "glass",
+      "note": "",
+      "tags": [
+        "うえきばち"
+      ]
+    },
+    {
+      "name": "せともの",
+      "category": "glass",
+      "note": "",
+      "tags": [
+        "せともの"
+      ]
+    },
+    {
+      "name": "ペットボトル",
+      "category": "pet",
+      "note": "キャップ・ラベルを外し、洗って乾かし、つぶして出す",
+      "tags": [
+        "ぺっとぼとる"
+      ]
+    },
+    {
+      "name": "食品トレイ",
+      "category": "shigen-pla",
+      "note": "プラマークがあるもの。汚れの落とせないものは燃せるごみへ",
+      "tags": [
+        "しょくひんとれい"
+      ]
+    },
+    {
+      "name": "カップ・パック類",
+      "category": "shigen-pla",
+      "note": "プラマークがあるもの",
+      "tags": [
+        "かっぷ",
+        "ぱっく"
+      ]
+    },
+    {
+      "name": "ラップ類",
+      "category": "shigen-pla",
+      "note": "",
+      "tags": [
+        "らっぷ"
+      ]
+    },
+    {
+      "name": "果物のネット",
+      "category": "shigen-pla",
+      "note": "",
+      "tags": [
+        "くだもののねっと"
+      ]
+    },
+    {
+      "name": "ペットボトルのふた",
+      "category": "shigen-pla",
+      "note": "",
+      "tags": [
+        "ぺっとぼとるのふた"
+      ]
+    },
+    {
+      "name": "発泡スチロール",
+      "category": "shigen-pla",
+      "note": "細かく砕いてから袋に入れる",
+      "tags": [
+        "はっぽうすちろーる"
+      ]
+    },
+    {
+      "name": "新聞紙",
+      "category": "kami",
+      "note": "ひもで縛る。新聞販売店の袋でも可",
+      "tags": [
+        "しんぶんし"
+      ]
+    },
+    {
+      "name": "雑誌・雑紙",
+      "category": "kami",
+      "note": "ひもで縛る",
+      "tags": [
+        "ざっし",
+        "ざつがみ"
+      ]
+    },
+    {
+      "name": "チラシ",
+      "category": "kami",
+      "note": "雑誌・雑紙と一緒にまとめる",
+      "tags": [
+        "ちらし"
+      ]
+    },
+    {
+      "name": "ダンボール",
+      "category": "kami",
+      "note": "ひもで縛る",
+      "tags": [
+        "だんぼーる"
+      ]
+    },
+    {
+      "name": "牛乳パック",
+      "category": "kami",
+      "note": "開いて洗い、乾かしてから出す",
+      "tags": [
+        "ぎゅうにゅうぱっく"
+      ]
+    },
+    {
+      "name": "飲料用紙パック",
+      "category": "kami",
+      "note": "内側にアルミが貼ってあるものは対象外（燃せるごみへ）",
+      "tags": [
+        "いんりょうようかみぱっく"
+      ]
+    },
+    {
+      "name": "タンス",
+      "category": "sodai",
+      "note": "粗大ごみ処理券（500円）を貼って出す",
+      "tags": [
+        "たんす"
+      ]
+    },
+    {
+      "name": "机",
+      "category": "sodai",
+      "note": "",
+      "tags": [
+        "つくえ"
+      ]
+    },
+    {
+      "name": "ソファー",
+      "category": "sodai",
+      "note": "",
+      "tags": [
+        "そふぁー"
+      ]
+    },
+    {
+      "name": "本棚",
+      "category": "sodai",
+      "note": "",
+      "tags": [
+        "ほんだな"
+      ]
+    },
+    {
+      "name": "食器棚",
+      "category": "sodai",
+      "note": "",
+      "tags": [
+        "しょっきだな"
+      ]
+    },
+    {
+      "name": "テレビ台",
+      "category": "sodai",
+      "note": "テレビ本体は家電リサイクル法対象で別扱い",
+      "tags": [
+        "てれびだい"
+      ]
+    },
+    {
+      "name": "自転車",
+      "category": "sodai",
+      "note": "",
+      "tags": [
+        "じてんしゃ"
+      ]
+    },
+    {
+      "name": "じゅうたん",
+      "category": "sodai",
+      "note": "長さ2mまで",
+      "tags": [
+        "じゅうたん"
+      ]
+    },
+    {
+      "name": "物干し竿",
+      "category": "sodai",
+      "note": "2mまで",
+      "tags": [
+        "ものほしざお"
+      ]
+    },
+    {
+      "name": "ストーブ・ファンヒーター",
+      "category": "sodai",
+      "note": "石油・ガス・電気式。燃料は必ず抜き取る",
+      "tags": [
+        "すとーぶ",
+        "ふぁんひーたー"
+      ]
+    },
+    {
+      "name": "こたつ",
+      "category": "sodai",
+      "note": "天板を含む",
+      "tags": [
+        "こたつ"
+      ]
+    },
+    {
+      "name": "扇風機",
+      "category": "sodai",
+      "note": "",
+      "tags": [
+        "せんぷうき"
+      ]
+    },
+    {
+      "name": "掃除機",
+      "category": "sodai",
+      "note": "",
+      "tags": [
+        "そうじき"
+      ]
+    },
+    {
+      "name": "布団",
+      "category": "sodai",
+      "note": "",
+      "tags": [
+        "ふとん"
+      ]
+    },
+    {
+      "name": "毛布",
+      "category": "sodai",
+      "note": "5枚まで",
+      "tags": [
+        "もうふ"
+      ]
+    },
+    {
+      "name": "座布団",
+      "category": "sodai",
+      "note": "5枚まで",
+      "tags": [
+        "ざぶとん"
+      ]
+    },
+    {
+      "name": "ベッド",
+      "category": "sodai",
+      "note": "セミダブルまで。ダブル以上は清掃センターへ要相談",
+      "tags": [
+        "べっど"
+      ]
+    },
+    {
+      "name": "マットレス",
+      "category": "sodai",
+      "note": "セミダブルまで",
+      "tags": [
+        "まっとれす"
+      ]
+    },
+    {
+      "name": "トタン",
+      "category": "sodai",
+      "note": "金属製のみ。直径30cm・長さ2mまでに束ねる",
+      "tags": [
+        "とたん"
+      ]
+    },
+    {
+      "name": "テレビ",
+      "category": "unknown",
+      "note": "家電リサイクル法対象品。購入店・買い替え先の販売店等へ",
+      "tags": [
+        "てれび"
+      ]
+    },
+    {
+      "name": "冷蔵庫・冷凍庫",
+      "category": "unknown",
+      "note": "家電リサイクル法対象品",
+      "tags": [
+        "れいぞうこ",
+        "れいとうこ"
+      ]
+    },
+    {
+      "name": "洗濯機・衣類乾燥機",
+      "category": "unknown",
+      "note": "家電リサイクル法対象品",
+      "tags": [
+        "せんたくき",
+        "いるいかんそうき"
+      ]
+    },
+    {
+      "name": "エアコン",
+      "category": "unknown",
+      "note": "家電リサイクル法対象品",
+      "tags": [
+        "えあこん"
+      ]
+    },
+    {
+      "name": "パソコン",
+      "category": "unknown",
+      "note": "メーカーまたはパソコン3R推進協会（03-5282-7685）へ",
+      "tags": [
+        "ぱそこん"
+      ]
+    },
+    {
+      "name": "タイヤ",
+      "category": "unknown",
+      "note": "市で収集・処理できません。販売店等へ",
+      "tags": [
+        "たいや"
+      ]
+    },
+    {
+      "name": "バッテリー",
+      "category": "unknown",
+      "note": "家電用を除く。市で収集・処理できません",
+      "tags": [
+        "ばってりー"
+      ]
+    },
+    {
+      "name": "消火器",
+      "category": "unknown",
+      "note": "ごみ搬出場所・清掃センターいずれにも出せません。販売店等へ",
+      "tags": [
+        "しょうかき"
+      ]
+    },
+    {
+      "name": "プロパンガスボンベ",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "ぷろぱんがすぼんべ"
+      ]
+    },
+    {
+      "name": "畳（断熱材入り）",
+      "category": "unknown",
+      "note": "清掃センターにも持ち込めません",
+      "tags": [
+        "たたみ"
+      ]
+    },
+    {
+      "name": "サーフボード",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "さーふぼーど"
+      ]
+    },
+    {
+      "name": "スノーボード",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "すのーぼーど"
+      ]
+    },
+    {
+      "name": "スキー板",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "すきーいた"
+      ]
+    },
+    {
+      "name": "注射針",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "ちゅうしゃばり"
+      ]
+    },
+    {
+      "name": "ゴルフクラブ・ゴルフバッグ",
+      "category": "sodai",
+      "note": "大型のものは粗大ごみ処理券（500円）を貼って出す。小型の部品は金属類へ",
+      "tags": []
+    },
+    {
+      "name": "生丸太",
+      "category": "unknown",
+      "note": "太さ10cm以上、または長さ2m以上のものは市で収集・処理できません",
+      "tags": [
+        "なままるた"
+      ]
+    },
+    {
+      "name": "雨どい",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "あまどい"
+      ]
+    },
+    {
+      "name": "水道管（塩ビ管）",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "すいどうかん",
+        "えんびかん"
+      ]
+    },
+    {
+      "name": "ビニールトタン",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": []
+    },
+    {
+      "name": "自動車部品",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "じどうしゃぶひん"
+      ]
+    },
+    {
+      "name": "耐火金庫",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "たいかきんこ"
+      ]
+    },
+    {
+      "name": "ステンレス製品・ホーロー製品",
+      "category": "unknown",
+      "note": "調理器具・物干し竿を除く。市で収集・処理できません",
+      "tags": [
+        "せいひん"
+      ]
+    },
+    {
+      "name": "除湿機",
+      "category": "unknown",
+      "note": "フロンを使用しているものは市で収集・処理できません",
+      "tags": [
+        "じょしつき"
+      ]
+    },
+    {
+      "name": "冷風機",
+      "category": "unknown",
+      "note": "フロンを使用しているものは市で収集・処理できません",
+      "tags": [
+        "れいふうき"
+      ]
+    },
+    {
+      "name": "農機具",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "のうきぐ"
+      ]
+    },
+    {
+      "name": "農業用ビニール",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "のうぎょうようびにーる"
+      ]
+    },
+    {
+      "name": "かわら",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "かわら"
+      ]
+    },
+    {
+      "name": "コンクリート",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": []
+    },
+    {
+      "name": "ブロック",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": []
+    },
+    {
+      "name": "ペンキ缶",
+      "category": "unknown",
+      "note": "空にしても市で収集・処理できません。販売店等へ",
+      "tags": [
+        "ぺんきかん"
+      ]
+    },
+    {
+      "name": "石",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "いし"
+      ]
+    },
+    {
+      "name": "砂",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "すな"
+      ]
+    },
+    {
+      "name": "薬品",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "やくひん"
+      ]
+    },
+    {
+      "name": "建築廃材",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "けんちくはいざい"
+      ]
+    },
+    {
+      "name": "浴槽",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "よくそう"
+      ]
+    },
+    {
+      "name": "土",
+      "category": "unknown",
+      "note": "市で収集・処理できません",
+      "tags": [
+        "つち"
+      ]
+    }
   ],
   "contact": [
-    { "name": "館山市役所 市民生活部環境課 一般廃棄物係", "note": "分別方法・収集日・粗大ごみ処理券に関すること", "tel": "0470223354", "hours": "平日 9:00〜16:30" },
-    { "name": "館山市清掃センター", "note": "直接搬入・持ち込みに関すること（館山市出野尾538）", "tel": "0470233033", "hours": "平日 9:00〜12:00、13:00〜16:00／土曜 9:00〜11:00（日曜・祝日を除く）" }
+    {
+      "name": "館山市役所 市民生活部環境課 一般廃棄物係",
+      "note": "分別方法・収集日・粗大ごみ処理券に関すること",
+      "tel": "0470223354",
+      "hours": "平日 9:00〜16:30"
+    },
+    {
+      "name": "館山市清掃センター",
+      "note": "直接搬入・持ち込みに関すること（館山市出野尾538）",
+      "tel": "0470233033",
+      "hours": "平日 9:00〜12:00、13:00〜16:00／土曜 9:00〜11:00（日曜・祝日を除く）"
+    }
   ],
   "features": {
     "notice": true,
@@ -427,6 +1605,14 @@
     "affiliate": true
   },
   "notices": [
+    {
+      "id": 3,
+      "type": "info",
+      "date": "2026-11-04",
+      "title": "燃せないごみの受け入れ場所が清掃センター敷地内に戻りました",
+      "body": "令和8年11月9日から、燃せないごみの直接搬入の受け入れ場所が清掃センター敷地内に戻りました。レイアウト変更で搬入時の動線も新しくなっているため、職員や誘導員の指示に従って搬入してください。",
+      "url": "https://www.city.tateyama.chiba.jp/kankyou-center/page100057.html"
+    },
     {
       "id": 2,
       "type": "info",
@@ -470,7 +1656,17 @@
     ]
   },
   "affiliate_items": [
-    { "icon": "🗑️", "name": "ごみステーション用ネット", "sub": "楽天で探す →", "url": "https://search.rakuten.co.jp/search/mall/%E3%82%B4%E3%83%9F%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88/" },
-    { "icon": "🛍️", "name": "ごみ袋", "sub": "楽天で探す →", "url": "https://search.rakuten.co.jp/search/mall/%E3%82%B4%E3%83%9F%E8%A2%8B/" }
+    {
+      "icon": "🗑️",
+      "name": "ごみステーション用ネット",
+      "sub": "楽天で探す →",
+      "url": "https://search.rakuten.co.jp/search/mall/%E3%82%B4%E3%83%9F%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88/"
+    },
+    {
+      "icon": "🛍️",
+      "name": "ごみ袋",
+      "sub": "楽天で探す →",
+      "url": "https://search.rakuten.co.jp/search/mall/%E3%82%B4%E3%83%9F%E8%A2%8B/"
+    }
   ]
 }

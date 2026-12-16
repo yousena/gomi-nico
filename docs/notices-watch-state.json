@@ -1,104 +1,206 @@
 {
   "_readme": "お知らせ（notices）定期監視タスク用の状態ファイル。週次スケジュールタスクが読み書きする。known_urlsは『既に把握済み＝新着として報告しない』URLの一覧。手動でdata_{city}.jsonにnoticesを追加した際は、このファイルのknown_urlsにもそのURLを追記しておくこと（忘れると次回の巡回で「新着候補」として二重報告される）。",
   "cities": {
+    "hayashima": {
+      "label": "早島町",
+      "check_url": "https://www.town.hayashima.lg.jp/news_list.html",
+      "check_note": "トップページに新着一覧のごみ関連項目なし（ごみの出し方分け方ナビのみ）。専用のお知らせ一覧は未特定",
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "higashiagatsuma": {
+      "label": "東吾妻町",
+      "check_url": "https://www.town.higashiagatsuma.gunma.jp/www/news.html",
+      "known_urls": [],
+      "check_note": "トップに新着のごみ関連なし。ごみカテゴリ（生ごみ処理機補助金・小型充電式電池）は既存項目と重複",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
+    "higashiura": {
+      "label": "東浦町",
+      "check_url": "https://www.town.aichi-higashiura.lg.jp/juyo/index.html",
+      "known_urls": [
+        "https://www.town.aichi-higashiura.lg.jp/juyo/16501.html",
+        "https://www.town.aichi-higashiura.lg.jp/juyo/16407.html"
+      ],
+      "check_note": "トップページが302リダイレクトで取得できず（プロキシ経由）。巡回未実施",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
+    "hitachiota": {
+      "label": "常陸太田市",
+      "check_url": "https://www.city.hitachiota.ibaraki.jp/news.php?type=0",
+      "known_urls": [
+        "https://www.city.hitachiota.ibaraki.jp/kurashi/news/page004633.html"
+      ],
+      "check_note": "指定ごみ袋の無料配布をnoticesに追加。さかなクン講演会（page011034）はごみ無関係と判断し対象外。",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
+    "hokota": {
+      "label": "鉾田市",
+      "check_url": "https://www.city.hokota.lg.jp/news.php?type=0",
+      "known_urls": [],
+      "last_checked": "2026-12-14T13:00:00+09:00",
+      "check_note": "トップ・ごみ分類ページに新着のごみ関連なし"
+    },
+    "ibaraki_machi": {
+      "label": "茨城町",
+      "check_url": "https://www.town.ibaraki.lg.jp/viewer/list-notice.html?idSubTop=1&id=1",
+      "known_urls": [],
+      "check_note": "廃食用油の有効活用協定（ENEOS・吉川油脂）の記事あり。日付・内容未確認のため反映せず",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
+    "ichikai": {
+      "label": "市貝町",
+      "check_url": "https://www.town.ichikai.tochigi.jp/alllist/whatsnew",
+      "known_urls": [
+        "https://www.town.ichikai.tochigi.jp/info/2154"
+      ],
+      "check_note": "廃食用油回収ボックスのページあり（掲載日不明のため反映せず）",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
+    "ichikawamisato": {
+      "label": "市川三郷町",
+      "check_url": "https://www.town.ichikawamisato.yamanashi.jp/01news/index.html",
+      "known_urls": [],
+      "check_note": "トップページが404で取得できず。巡回未実施",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
+    "ikeda_gifu": {
+      "label": "池田町（岐阜）",
+      "check_url": "https://www.town.gifu-ikeda.lg.jp/news/0001.html",
+      "known_urls": [],
+      "check_note": "ごみカテゴリは固定メニューのみで新着一覧なし",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
+    "inashiki": {
+      "label": "稲敷市",
+      "check_url": "https://www.city.inashiki.lg.jp/news.php",
+      "known_urls": [
+        "https://www.city.inashiki.lg.jp/page/page011446.html"
+      ],
+      "check_note": "使用済み食用油の拠点回収（2026-07-30更新）あり。直近2か月より古いため反映せず",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
+    "ishioka": {
+      "label": "石岡市",
+      "check_url": "https://www.city.ishioka.lg.jp/news.php?type=0",
+      "known_urls": [
+        "https://www.city.ishioka.lg.jp/shigoto_sangyo_machi/anshinanzen_machizukuri/page013248.html"
+      ],
+      "check_note": "インクカートリッジ回収（犯罪被害者支援）はごみ収集と無関係のため対象外",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
+    "isumi": {
+      "label": "いすみ市",
+      "check_url": "https://www.city.isumi.lg.jp/gyosei/index.html#news",
+      "known_urls": [
+        "https://www.city.isumi.lg.jp/soshikikarasagasu/kankyosuidoka/kurashi_tetsuzuki/1/1/1354.html"
+      ],
+      "check_note": "トップページ経由の確認のみ。9月の収集日変更は既にnotices反映済み",
+      "last_checked": "2026-12-14T13:00:00+09:00"
+    },
     "aikawa": {
       "label": "愛川町",
       "check_url": "https://www.town.aikawa.kanagawa.jp/news_ichiran.html",
-      "check_note": "新着情報一覧ページは2023年から更新されておらず「新着なし」表示。実質巡回不可のため、トップページ等での確認が必要",
+      "check_note": "新着情報にごみ関連なし（町からのお知らせは0件）",
       "known_urls": [],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "last_checked": "2026-11-01T12:00:00+09:00"
     },
     "ami": {
       "label": "阿見町",
-      "check_url": "https://www.town.ami.lg.jp/news/0001.html",
+      "check_url": "https://www.town.ami.lg.jp/category/13-2-2-0-0-0-0-0-0-0.html",
       "known_urls": [
-        "https://www.town.ami.lg.jp/0000017172.html"
+        "https://www.town.ami.lg.jp/0000016244.html",
+        "https://www.town.ami.lg.jp/0000015654.html",
+        "https://www.town.ami.lg.jp/0000002055.html",
+        "https://www.town.ami.lg.jp/0000014422.html",
+        "https://www.town.ami.lg.jp/0000014174.html"
       ],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "last_checked": "2026-11-01T12:00:00+09:00",
+      "check_note": "ごみの収集・搬入カテゴリの最新は2026-04-23（GW混雑情報）。直近2か月に新着なし"
     },
     "bando": {
       "label": "坂東市",
-      "check_url": "https://www.city.bando.lg.jp/news.php?type=0",
+      "check_url": "https://www.city.bando.lg.jp/page/dir009035.html",
       "known_urls": [
-        "https://www.city.bando.lg.jp/page/page009611.html",
-        "https://www.city.bando.lg.jp/page/page010655.html",
-        "https://www.city.bando.lg.jp/page/page010173.html",
-        "https://www.city.bando.lg.jp/page/page009470.html",
-        "https://www.city.bando.lg.jp/page/page005968.html"
+        "https://www.city.bando.lg.jp/page/page000257.html"
       ],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "last_checked": "2026-11-01T12:00:00+09:00",
+      "check_note": "トップページは2回目で取得でき、ごみ関連の新着なし（1回目は503）。専用の新着一覧URLは未特定"
     },
     "choshi": {
       "label": "銚子市",
       "check_url": "https://www.city.choshi.chiba.jp/news.html",
+      "check_note": "台貫復旧(10/28)と許可取消し終了(10/1)をnoticesに反映。指定ごみ袋取扱所一覧表(10/16)は一覧のため対象外",
       "known_urls": [
-        "https://www.city.choshi.chiba.jp/business/page1501_00059.html",
         "https://www.city.choshi.chiba.jp/business/page1501_00056.html",
+        "https://www.city.choshi.chiba.jp/kurashi/page150029.html",
         "https://www.city.choshi.chiba.jp/business/page1501_00053.html",
         "https://www.city.choshi.chiba.jp/business/page1501_00051.html",
-        "https://www.city.choshi.chiba.jp/business/page1501_00050.html",
-        "https://www.city.choshi.chiba.jp/shobo/page1701_00044.html",
-        "https://www.city.choshi.chiba.jp/kurashi/page150029.html"
+        "https://www.city.choshi.chiba.jp/business/page1501_00050.html"
       ],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "last_checked": "2026-11-01T12:00:00+09:00"
     },
     "fujimi_nagano": {
       "label": "富士見町",
       "check_url": "https://www.town.fujimi.lg.jp/soshiki/list1-1.html",
       "known_urls": [],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "last_checked": "2026-11-01T12:00:00+09:00",
+      "check_note": "お知らせ一覧の1ページ目のみ確認、ごみ関連なし（2〜4ページ目は未確認）"
     },
     "godo": {
       "label": "神戸町",
       "check_url": "https://www.town.godo.gifu.jp/contents/news_bn/",
-      "check_note": "お知らせ一覧のURLはトップ連動のバックナンバー形式。ごみ関連は家庭ごみガイドブック公開（2026-09-01頃）のみ確認",
+      "check_note": "家庭ごみガイドブック(9/1)を追加。ガイドブックPDFは本文を機械的に読めず内容は未確認。ダンボールコンポスト講座・交流会はイベントのため対象外",
       "known_urls": [
-        "https://www.town.godo.gifu.jp/life/gimi_ri/pdf/gomi_guide.pdf"
+        "https://www.town.godo.gifu.jp/life/gimi_ri/pdf/gomi_guide.pdf?20260402",
+        "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/7a4bfd35e5818221926fb55c4d17d74c.pdf",
+        "https://www.town.godo.gifu.jp/wp/wp-content/uploads/2026/10/ab9a825e079904f189e4389f3ed32f11.pdf"
       ],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "last_checked": "2026-11-01T12:00:00+09:00"
     },
     "goka": {
       "label": "五霞町",
       "check_url": "https://www.town.goka.lg.jp/",
-      "check_note": "トップページがJavaScript描画で新着一覧を取得できなかった。お知らせ一覧URLの特定が必要",
+      "check_note": "トップページにお知らせ一覧がなく、ごみ関連の新着一覧URLを特定できなかった。要手動確認",
       "known_urls": [],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "last_checked": "2026-11-01T12:00:00+09:00"
     },
     "gosen": {
       "label": "五泉市",
       "check_url": "https://www.city.gosen.lg.jp/info",
-      "check_note": "新着一覧(new.html)は2017年から更新なし。/info は日付なしの一覧で直近のごみ関連なし",
+      "check_note": "トップのお知らせにごみ関連なし。/new.htmlは2017年更新の空ページ",
       "known_urls": [],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "last_checked": "2026-11-01T12:00:00+09:00"
     },
     "haga": {
       "label": "芳賀町",
       "check_url": "https://www.town.tochigi-haga.lg.jp/shinchaku/index.html",
       "known_urls": [],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "last_checked": "2026-11-01T12:00:00+09:00",
+      "check_note": "トップの新着情報（10/28〜11/1）にごみ関連なし"
     },
     "hakone": {
       "label": "箱根町",
-      "check_url": "https://www.town.hakone.kanagawa.jp/",
-      "check_note": "お知らせ一覧URL未特定。トップの注目情報のみ確認（リチウムイオン電池の火災注意ページあり、日付不明のため未反映）",
-      "known_urls": [
-        "https://www.town.hakone.kanagawa.jp/www/contents/1698367052563/index.html"
-      ],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "check_url": "https://www.town.hakone.kanagawa.jp/www/genre/1000100000036/index.html",
+      "check_note": "トップページは503で取得不可。ごみの分け方ページ(更新日2026-10-15)のみ確認し、お知らせ一覧は未確認。要再確認",
+      "known_urls": [],
+      "last_checked": "2026-11-01T12:00:00+09:00"
     },
     "hashikami": {
       "label": "階上町",
-      "check_url": "https://www.town.hashikami.lg.jp/news/index.cfm/view.1.-.-.html",
-      "known_urls": [],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "check_url": "https://www.town.hashikami.lg.jp/index.cfm/7,0,27,html",
+      "known_urls": [
+        "https://www.town.hashikami.lg.jp/index.cfm/7,26289,27,html"
+      ],
+      "last_checked": "2026-11-01T12:00:00+09:00",
+      "check_note": "家庭用コンポスト購入費補助(10/28)は分別ルールに直接関係しないため反映せず（判断に迷う案件として報告）"
     },
     "hatoyama": {
       "label": "鳩山町",
-      "check_url": "https://www.town.hatoyama.saitama.jp/news.php?type=0",
-      "known_urls": [
-        "https://www.town.hatoyama.saitama.jp/kurashi/gomi_seikatsukankyo/gomi_recycle/page004461.html"
-      ],
-      "last_checked": "2026-11-10T12:00:00+09:00"
+      "check_url": "https://www.town.hatoyama.saitama.jp/kurashi/gomi_seikatsukankyo/gomi_recycle/gomi_recycling.html",
+      "known_urls": [],
+      "last_checked": "2026-11-01T12:00:00+09:00",
+      "check_note": "トップページにごみ関連の新着なし"
     },
     "shiki": {
       "label": "志木市",
@@ -190,6 +292,93 @@
         "https://www.city.toda.saitama.jp/soshiki/212/kankyo-cl-henkoutodoke.html"
       ],
       "last_checked": "2026-10-22T09:00:00+09:00"
+    },
+    "ranzan": {
+      "label": "嵐山町",
+      "check_url": "https://www.town.ranzan.saitama.jp/",
+      "check_note": "新着一覧URL未特定。トップページの新着のみ確認（直近2か月でごみ関連なし）",
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "nasu": {
+      "label": "那須町",
+      "check_url": "https://www.town.nasu.lg.jp/",
+      "check_note": "トップに新着一覧なし、RSSも空。お知らせ一覧URLの特定が必要",
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "showa_gunma": {
+      "label": "昭和村（群馬）",
+      "check_url": "https://www.vill.showa.gunma.jp/",
+      "check_note": "トップに新着一覧が表示されず取得不可。お知らせ一覧URLの特定が必要",
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "shinto": {
+      "label": "榛東村",
+      "check_url": "https://www.vill.shinto.gunma.jp/viewer/list-notice.html?id=1",
+      "known_urls": [
+        "https://www.vill.shinto.gunma.jp/life/000034/000035/p001531.html"
+      ],
+      "last_checked": "2026-12-15T13:00:00+09:00",
+      "check_note": "一覧ページ自体は直接取得できず（404）、トップ経由で確認。食品ロス啓発（2026-12-03）は収集ルールに関係せず反映せず"
+    },
+    "toyoyama": {
+      "label": "豊山町",
+      "check_url": "https://www.town.toyoyama.lg.jp/newslist.html",
+      "check_note": "コンタクトレンズケース回収（2026-12-07）は詳細未確認のため反映せず",
+      "known_urls": [
+        "https://www.town.toyoyama.lg.jp/kurashi/sigen/1007929/1006004.html",
+        "https://www.town.toyoyama.lg.jp/kurashi/sigen/1007930/1008228.html"
+      ],
+      "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "ushiku": {
+      "label": "牛久市",
+      "check_url": "https://www.city.ushiku.lg.jp/news.php?type=0",
+      "known_urls": [
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page014796.html",
+        "https://www.city.ushiku.lg.jp/kurashi-tetsuduki/seikatsu/gomi-recycle/page011149.html"
+      ],
+      "last_checked": "2026-12-15T13:00:00+09:00",
+      "check_note": "トップページ（/）は接続できなかったが、ごみ・リサイクルのニュースページは取得可。"
+    },
+    "tomi": {
+      "label": "東御市",
+      "check_url": "https://www.city.tomi.nagano.jp/contents/newinfo/index.html",
+      "check_note": "一覧に日付表示がなく期間絞り込み不可。ごみ関連項目なし",
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "takahagi": {
+      "label": "高萩市",
+      "check_url": "https://www.city.takahagi.ibaraki.jp/update.php",
+      "check_note": "一般廃棄物処理基本計画（案）パブコメ（2026-12-04〜12-17）は提出方法等が不明確のため反映せず",
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "tateyama": {
+      "label": "館山市",
+      "check_url": "https://www.city.tateyama.chiba.jp/news.html",
+      "check_note": "日付付きの新着一覧なし。新着判定不可",
+      "known_urls": [
+        "https://www.city.tateyama.chiba.jp/kankyou-center/page100057.html"
+      ],
+      "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "watari": {
+      "label": "亘理町",
+      "check_url": "https://www.town.watari.miyagi.jp/news/",
+      "check_note": "令和9年度カレンダー広告募集（日付不明）のみ確認。反映せず",
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "takanezawa": {
+      "label": "高根沢町",
+      "check_url": "https://www.town.takanezawa.tochigi.jp/",
+      "check_note": "トップからお知らせ一覧を特定できず。ごみ関連の新着確認不可",
+      "known_urls": [],
+      "last_checked": "2026-12-15T13:00:00+09:00"
     }
   }
 }
