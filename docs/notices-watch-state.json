@@ -3,99 +3,100 @@
   "cities": {
     "hayashima": {
       "label": "早島町",
-      "check_url": "https://www.town.hayashima.lg.jp/",
+      "check_url": "https://www.town.hayashima.lg.jp/news_list.html",
       "check_note": "トップページに新着一覧のごみ関連項目なし（ごみの出し方分け方ナビのみ）。専用のお知らせ一覧は未特定",
-      "known_urls": [
-        "https://www.town.hayashima.lg.jp/soshiki/jogesuido/gyomu/gomi/katei_gomi/gomi_search/2351.html"
-      ],
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "known_urls": [],
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "higashiagatsuma": {
       "label": "東吾妻町",
-      "check_url": "https://www.town.higashiagatsuma.gunma.jp/",
+      "check_url": "https://www.town.higashiagatsuma.gunma.jp/www/news.html",
       "known_urls": [],
       "check_note": "トップに新着のごみ関連なし。ごみカテゴリ（生ごみ処理機補助金・小型充電式電池）は既存項目と重複",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "higashiura": {
       "label": "東浦町",
-      "check_url": "https://www.town.aichi-higashiura.lg.jp/",
-      "known_urls": [],
+      "check_url": "https://www.town.aichi-higashiura.lg.jp/juyo/index.html",
+      "known_urls": [
+        "https://www.town.aichi-higashiura.lg.jp/juyo/16501.html",
+        "https://www.town.aichi-higashiura.lg.jp/juyo/16407.html"
+      ],
       "check_note": "トップページが302リダイレクトで取得できず（プロキシ経由）。巡回未実施",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "hitachiota": {
       "label": "常陸太田市",
-      "check_url": "https://www.city.hitachiota.ibaraki.jp/kurashi/gomi-kankyo/",
+      "check_url": "https://www.city.hitachiota.ibaraki.jp/news.php?type=0",
       "known_urls": [
         "https://www.city.hitachiota.ibaraki.jp/kurashi/news/page004633.html"
       ],
       "check_note": "指定ごみ袋の無料配布をnoticesに追加。さかなクン講演会（page011034）はごみ無関係と判断し対象外。",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "hokota": {
       "label": "鉾田市",
-      "check_url": "https://www.city.hokota.lg.jp/page/dir000431.html",
+      "check_url": "https://www.city.hokota.lg.jp/news.php?type=0",
       "known_urls": [],
-      "last_checked": "2026-12-13T13:00:00+09:00",
+      "last_checked": "2026-12-14T13:00:00+09:00",
       "check_note": "トップ・ごみ分類ページに新着のごみ関連なし"
     },
     "ibaraki_machi": {
       "label": "茨城町",
-      "check_url": "https://www.town.ibaraki.lg.jp/gyousei/kurashitetuduki/gomirisaikle/index.html",
+      "check_url": "https://www.town.ibaraki.lg.jp/viewer/list-notice.html?idSubTop=1&id=1",
       "known_urls": [],
       "check_note": "廃食用油の有効活用協定（ENEOS・吉川油脂）の記事あり。日付・内容未確認のため反映せず",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "ichikai": {
       "label": "市貝町",
-      "check_url": "https://www.town.ichikai.tochigi.jp/menu/65",
+      "check_url": "https://www.town.ichikai.tochigi.jp/alllist/whatsnew",
       "known_urls": [
         "https://www.town.ichikai.tochigi.jp/info/2154"
       ],
       "check_note": "廃食用油回収ボックスのページあり（掲載日不明のため反映せず）",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "ichikawamisato": {
       "label": "市川三郷町",
-      "check_url": "https://www.town.ichikawamisato.yamanashi.jp/",
+      "check_url": "https://www.town.ichikawamisato.yamanashi.jp/01news/index.html",
       "known_urls": [],
       "check_note": "トップページが404で取得できず。巡回未実施",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "ikeda_gifu": {
       "label": "池田町（岐阜）",
-      "check_url": "https://www.town.gifu-ikeda.lg.jp/category/6-7-0-0-0-0-0-0-0-0.html",
+      "check_url": "https://www.town.gifu-ikeda.lg.jp/news/0001.html",
       "known_urls": [],
       "check_note": "ごみカテゴリは固定メニューのみで新着一覧なし",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "inashiki": {
       "label": "稲敷市",
-      "check_url": "https://www.city.inashiki.lg.jp/page/dir008037.html",
+      "check_url": "https://www.city.inashiki.lg.jp/news.php",
       "known_urls": [
         "https://www.city.inashiki.lg.jp/page/page011446.html"
       ],
       "check_note": "使用済み食用油の拠点回収（2026-07-30更新）あり。直近2か月より古いため反映せず",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "ishioka": {
       "label": "石岡市",
-      "check_url": "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/",
+      "check_url": "https://www.city.ishioka.lg.jp/news.php?type=0",
       "known_urls": [
         "https://www.city.ishioka.lg.jp/shigoto_sangyo_machi/anshinanzen_machizukuri/page013248.html"
       ],
-      "check_note": "インクカートリッジ回収（犯罪被害者支援）は一般ごみ分別と無関係として対象外",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "check_note": "インクカートリッジ回収（犯罪被害者支援）はごみ収集と無関係のため対象外",
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "isumi": {
       "label": "いすみ市",
-      "check_url": "https://www.city.isumi.lg.jp/soshikikarasagasu/kankyosuidoka/kurashi_tetsuzuki/1/index.html",
+      "check_url": "https://www.city.isumi.lg.jp/gyosei/index.html#news",
       "known_urls": [
         "https://www.city.isumi.lg.jp/soshikikarasagasu/kankyosuidoka/kurashi_tetsuzuki/1/1/1354.html"
       ],
-      "check_note": "トップの新着欄は日付表示なし。9月の収集日変更（1354.html）は反映済み",
-      "last_checked": "2026-12-13T13:00:00+09:00"
+      "check_note": "トップページ経由の確認のみ。9月の収集日変更は既にnotices反映済み",
+      "last_checked": "2026-12-14T13:00:00+09:00"
     },
     "aikawa": {
       "label": "愛川町",
