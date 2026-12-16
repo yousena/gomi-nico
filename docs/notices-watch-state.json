@@ -6,14 +6,14 @@
       "check_url": "https://www.town.hayashima.lg.jp/news_list.html",
       "check_note": "新着情報なし（ごみ関連の新着は無し）",
       "known_urls": [],
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "higashiagatsuma": {
       "label": "東吾妻町",
       "check_url": "https://www.town.higashiagatsuma.gunma.jp/www/genre/1202933047658/index.html",
       "known_urls": [],
       "check_note": "直近のお知らせにごみ関連なし",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "higashiura": {
       "label": "東浦町",
@@ -22,7 +22,7 @@
         "https://www.town.aichi-higashiura.lg.jp/juyo/16501.html"
       ],
       "check_note": "直近2か月にごみ関連の新着なし",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "hitachiota": {
       "label": "常陸太田市",
@@ -31,15 +31,16 @@
         "https://www.city.hitachiota.ibaraki.jp/kurashi/news/page011421.html"
       ],
       "check_note": "ごみ関連の新着なし",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "hokota": {
       "label": "鉾田市",
       "check_url": "https://www.city.hokota.lg.jp/news.php?type=0",
       "known_urls": [
-        "https://www.city.hokota.lg.jp/page/page007543.html"
+        "https://www.city.hokota.lg.jp/page/page007543.html",
+        "https://www.city.hokota.lg.jp/page/page004729.html"
       ],
-      "last_checked": "2026-11-22T12:00:00+09:00",
+      "last_checked": "2026-11-23T12:00:00+09:00",
       "check_note": "廃棄物処理計画の掲載のみで住民向け実害情報ではないため未反映"
     },
     "ibaraki_machi": {
@@ -49,14 +50,14 @@
         "https://www.town.ibaraki.lg.jp/gyousei/kurashitetuduki/ibasunhall/004135.html"
       ],
       "check_note": "古着・古布回収BOX設置（生涯学習課・募集情報）は公民館の取り組みで反映対象外と判断",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "ichikai": {
       "label": "市貝町",
       "check_url": "https://www.town.ichikai.tochigi.jp/alllist/whatsnew",
       "known_urls": [],
       "check_note": "直近の新着・お知らせにごみ関連なし",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "ichikawamisato": {
       "label": "市川三郷町",
@@ -65,38 +66,45 @@
         "https://www.town.ichikawamisato.yamanashi.jp/02topics/2026-0601-1837-23.html"
       ],
       "check_note": "直近2か月にごみ関連の新着なし",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "ikeda_gifu": {
       "label": "池田町",
       "check_url": "https://www.town.gifu-ikeda.lg.jp/news/0001.html",
       "known_urls": [],
       "check_note": "直近の新着にごみ関連なし",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "inashiki": {
       "label": "稲敷市",
-      "check_url": "https://www.city.inashiki.lg.jp/",
-      "known_urls": [],
+      "check_url": "https://www.city.inashiki.lg.jp/news.php",
+      "known_urls": [
+        "https://www.city.inashiki.lg.jp/page/page011446.html"
+      ],
       "check_note": "トップページのみ確認。専用の新着一覧URLは未特定。ごみ関連の新着なし",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "ishioka": {
       "label": "石岡市",
-      "check_url": "https://www.city.ishioka.lg.jp/news.php?type=0",
-      "known_urls": [],
-      "check_note": "トップページから確認。ごみ関連の新着なし",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "check_url": "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi/",
+      "known_urls": [
+        "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi/page012850.html",
+        "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi/page012842.html",
+        "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi/page012636.html",
+        "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi/page012606.html",
+        "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi/page012296.html"
+      ],
+      "check_note": "新着一覧ではなく「ごみ」カテゴリページを巡回。各項目に日付が表示されないため、新着判定はURLの増減で行う。",
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "isumi": {
       "label": "いすみ市",
-      "check_url": "https://www.city.isumi.lg.jp/gyosei/index.html",
+      "check_url": "https://www.city.isumi.lg.jp/gyosei/index.html#news",
       "known_urls": [
-        "https://www.city.isumi.lg.jp/soshikikarasagasu/kankyosuidoka/kurashi_tetsuzuki/1/1/1354.html",
-        "https://www.city.isumi.lg.jp/soshikikarasagasu/kankyosuidoka/kurashi_tetsuzuki/1/1355.html"
+        "https://www.city.isumi.lg.jp/soshikikarasagasu/kankyosuidoka/kurashi_tetsuzuki/1/1/1354.html"
       ],
-      "check_note": "9月の収集日変更は既存noticesに反映済み",
-      "last_checked": "2026-11-22T12:00:00+09:00"
+      "check_note": "お知らせ一覧の専用URLが不明（トップのトピックスのみ確認）。日付も表示されない。",
+      "last_checked": "2026-11-23T12:00:00+09:00"
     },
     "aikawa": {
       "label": "愛川町",
