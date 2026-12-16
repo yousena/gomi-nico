@@ -1115,6 +1115,10 @@
   <url>
     <loc>https://gomi-nico.jp/mibu/</loc>
     <lastmod>2026-10-29</lastmod>
+  <!-- 白子町（千葉県） -->
+  <url>
+    <loc>https://gomi-nico.jp/shirako/</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
