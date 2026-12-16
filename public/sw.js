@@ -3,11 +3,7 @@
    戦略: アプリシェル → キャッシュ優先 / データ → ネットワーク優先
 ===================================================== */
 
-const CACHE_NAME   = 'gomi-nico-v270';
-const CACHE_NAME   = 'gomi-nico-v268';
-const CACHE_NAME   = 'gomi-nico-v269';
-const CACHE_NAME   = 'gomi-nico-v268';
-const CACHE_NAME   = 'gomi-nico-v272';
+const CACHE_NAME   = 'gomi-nico-v273';
 const SHELL_ASSETS = [
   '/shiki/',
   '/shiki/index.html',
@@ -19,7 +15,6 @@ const SHELL_ASSETS = [
   '/kawaguchi/index.html',
   '/okegawa/',
   '/higashichichibu/',
-  '/kamisato/',
   '/kitamoto/',
   '/yoshimi/',
   '/yoshikawa/',
@@ -54,7 +49,6 @@ const SHELL_ASSETS = [
   '/oi/',
   '/matsuda/',
   '/yamakita/',
-  '/matsuda/',
   '/yugawara/',
   '/oiso/',
   '/ninomiya/',
@@ -124,7 +118,6 @@ const SHELL_ASSETS = [
   '/fujimi_nagano/',
   '/izu/',
   '/tagami/',
-  '/kamisato/',
   '/tarui/',
   '/uenohara/',
   '/watari/',
@@ -156,12 +149,8 @@ const SHELL_ASSETS = [
   '/matsubushi/',
   '/kamikawa_saitama/',
   '/kamisato/',
-  '/ranzan/',
   '/moroyama/',
   '/kawajima/',
-  '/matsubushi/',
-  '/kamikawa/',
-  '/kamisato/',
   '/script.js',
   '/data_shiki.json',
   '/data_warabi.json',
@@ -169,7 +158,6 @@ const SHELL_ASSETS = [
   '/data_kawaguchi.json',
   '/data_okegawa.json',
   '/data_higashichichibu.json',
-  '/data_kamisato.json',
   '/data_kitamoto.json',
   '/data_yoshimi.json',
   '/data_yoshikawa.json',
@@ -204,7 +192,6 @@ const SHELL_ASSETS = [
   '/data_oi.json',
   '/data_matsuda.json',
   '/data_yamakita.json',
-  '/data_matsuda.json',
   '/data_yugawara.json',
   '/data_oiso.json',
   '/data_ninomiya.json',
@@ -274,7 +261,6 @@ const SHELL_ASSETS = [
   '/data_fujimi_nagano.json',
   '/data_izu.json',
   '/data_tagami.json',
-  '/data_kamisato.json',
   '/data_tarui.json',
   '/data_uenohara.json',
   '/data_watari.json',
@@ -306,12 +292,8 @@ const SHELL_ASSETS = [
   '/data_matsubushi.json',
   '/data_kamikawa_saitama.json',
   '/data_kamisato.json',
-  '/data_ranzan.json',
   '/data_moroyama.json',
   '/data_kawajima.json',
-  '/data_matsubushi.json',
-  '/data_kamikawa.json',
-  '/data_kamisato.json',
   '/manifest.json',
   '/favicon.ico',
   '/icons/favicon-32x32.png',
