@@ -7,6 +7,7 @@ const CACHE_NAME   = 'gomi-nico-v270';
 const CACHE_NAME   = 'gomi-nico-v268';
 const CACHE_NAME   = 'gomi-nico-v269';
 const CACHE_NAME   = 'gomi-nico-v268';
+const CACHE_NAME   = 'gomi-nico-v272';
 const SHELL_ASSETS = [
   '/shiki/',
   '/shiki/index.html',
@@ -151,6 +152,11 @@ const SHELL_ASSETS = [
   '/ranzan/',
   '/misato_saitama/',
   '/matsubushi/',
+  '/kamikawa_saitama/',
+  '/kamisato/',
+  '/ranzan/',
+  '/moroyama/',
+  '/kawajima/',
   '/script.js',
   '/data_shiki.json',
   '/data_warabi.json',
@@ -291,6 +297,11 @@ const SHELL_ASSETS = [
   '/data_ranzan.json',
   '/data_misato_saitama.json',
   '/data_matsubushi.json',
+  '/data_kamikawa_saitama.json',
+  '/data_kamisato.json',
+  '/data_ranzan.json',
+  '/data_moroyama.json',
+  '/data_kawajima.json',
   '/manifest.json',
   '/favicon.ico',
   '/icons/favicon-32x32.png',
