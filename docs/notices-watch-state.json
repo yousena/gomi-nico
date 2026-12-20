@@ -379,6 +379,88 @@
       "check_note": "トップからお知らせ一覧を特定できず。ごみ関連の新着確認不可",
       "known_urls": [],
       "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "higashichichibu": {
+      "label": "東秩父村",
+      "check_url": "http://www.vill.higashichichibu.saitama.jp/",
+      "check_note": "トップにごみ関連の新着なし",
+      "known_urls": ["http://www.vill.higashichichibu.saitama.jp/soshiki/05/gominodashikata.html"],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "itako": {
+      "label": "潮来市",
+      "check_url": "https://www.city.itako.lg.jp/",
+      "known_urls": ["https://www.city.itako.lg.jp/ku-te/se-kankyo/gomi/page009161.html"],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "izu": {
+      "label": "伊豆市",
+      "check_url": "https://www.city.izu.shizuoka.jp/",
+      "check_note": "トップにごみ関連の新着なし",
+      "known_urls": [],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "kamikawa_saitama": {
+      "label": "神川町",
+      "check_url": "https://www.town.kamikawa.saitama.jp/",
+      "check_note": "トップにごみ関連の新着なし",
+      "known_urls": [],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "kamisato": {
+      "label": "上里町",
+      "check_url": "https://www.town.kamisato.saitama.jp/",
+      "check_note": "トップにごみ関連の新着なし",
+      "known_urls": [],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "kamo_niigata": {
+      "label": "加茂市",
+      "check_url": "https://www.city.kamo.niigata.jp/",
+      "check_note": "トップにごみ関連の新着なし",
+      "known_urls": [],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "kamogawa": {
+      "label": "鴨川市",
+      "check_url": "https://www.city.kamogawa.lg.jp/",
+      "known_urls": ["https://www.city.kamogawa.lg.jp/soshiki/9/739.html"],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "kanra": {
+      "label": "甘楽町",
+      "check_url": "https://www.town.kanra.gunma.jp/",
+      "check_note": "SSL証明書のホスト名不一致で取得できず。確認不可",
+      "known_urls": [],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "kasama": {
+      "label": "笠間市",
+      "check_url": "https://www.city.kasama.lg.jp/",
+      "check_note": "トップにごみ関連の新着なし",
+      "known_urls": [],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "kasumigaura": {
+      "label": "かすみがうら市",
+      "check_url": "https://www.city.kasumigaura.lg.jp/",
+      "check_note": "トップに「年末年始のごみ収集について（令和8年度）」(page020418)の掲載あり。ページ本文を取得できず（288バイトの応答）、内容未確認のため反映せず。次回再確認",
+      "known_urls": [],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "katashina": {
+      "label": "片品村",
+      "check_url": "https://www.vill.katashina.gunma.jp/",
+      "check_note": "トップにごみ関連の新着なし",
+      "known_urls": [],
+      "last_checked": "2026-12-20T13:00:00+09:00"
+    },
+    "katsuura": {
+      "label": "勝浦市",
+      "check_url": "https://www.city.katsuura.lg.jp/",
+      "check_note": "トップにごみ関連の新着なし",
+      "known_urls": [],
+      "last_checked": "2026-12-20T13:00:00+09:00"
     }
   }
 }
