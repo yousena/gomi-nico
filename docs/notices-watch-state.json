@@ -379,6 +379,151 @@
       "check_note": "トップからお知らせ一覧を特定できず。ごみ関連の新着確認不可",
       "known_urls": [],
       "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "kawaba": {
+      "label": "川場村",
+      "check_url": "https://www.vill.kawaba.gunma.jp/kurashi/tetsuzuki/kankyou/",
+      "known_urls": [
+        "https://www.vill.kawaba.gunma.jp/kurashi/tetsuzuki/kankyou/gomi.html",
+        "https://www.vill.kawaba.gunma.jp/kurashi/tetsuzuki/item/7c02152362658793e04ae2cee586fd17_5.pdf"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00",
+      "check_note": "村全体の新着一覧は未特定。ごみ・環境カテゴリに新しいお知らせなし"
+    },
+    "kawachi": {
+      "label": "河内町",
+      "check_url": "https://www.town.ibaraki-kawachi.lg.jp/page/dir000010.html",
+      "known_urls": [
+        "https://www.town.ibaraki-kawachi.lg.jp/page/page003112.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00",
+      "check_note": "指定ごみ袋の在庫に関する案内（2026年4月）は期間外のため未反映"
+    },
+    "kawaguchi": {
+      "label": "川口市",
+      "check_url": "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/index.html",
+      "known_urls": [
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/1/25554.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/1/51727.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/4939.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/3468.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/1947.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/38143.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/1/53218.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/7609.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/7971.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/36045.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/1951.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/3482.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/4346.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/1/47403.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/52034.html",
+        "https://www.city.kawaguchi.lg.jp/soshiki/01100/040/4/1/3481.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00"
+    },
+    "kawajima": {
+      "label": "川島町",
+      "check_url": "https://www.town.kawajima.saitama.jp/1023.htm",
+      "known_urls": [
+        "https://www.town.kawajima.saitama.jp/8581.htm",
+        "https://www.town.kawajima.saitama.jp/2576.htm",
+        "https://www.town.kawajima.saitama.jp/item/15805.htm"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00",
+      "check_note": "新ごみ処理施設整備基本計画（案）の意見募集は対象外"
+    },
+    "kawanishi_yamagata": {
+      "label": "川西町",
+      "check_url": "https://www.town.kawanishi.yamagata.jp/kurashi/gomi/",
+      "known_urls": [
+        "https://www.town.kawanishi.yamagata.jp/kurashi/gomi/2023-0209-1435-77.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00",
+      "check_note": "ごみカテゴリに新しいお知らせなし"
+    },
+    "kimitsu": {
+      "label": "君津市",
+      "check_url": "https://www.city.kimitsu.lg.jp/soshiki/15/index-2.html",
+      "known_urls": [
+        "https://www.city.kimitsu.lg.jp/soshiki/15/1022.html",
+        "https://www.city.kimitsu.lg.jp/soshiki/15/29742.html",
+        "https://www.city.kimitsu.lg.jp/soshiki/15/72700.html",
+        "https://www.city.kimitsu.lg.jp/soshiki/15/62847.html",
+        "https://www.city.kimitsu.lg.jp/soshiki/15/92856.html",
+        "https://www.city.kimitsu.lg.jp/soshiki/15/93037.html",
+        "https://www.city.kimitsu.lg.jp/soshiki/15/82740.html",
+        "https://www.city.kimitsu.lg.jp/soshiki/15/35711.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00",
+      "check_note": "台風第25号の災害ごみ受入（12/11更新）は対象者が限られるため未反映"
+    },
+    "kitamoto": {
+      "label": "北本市",
+      "check_url": "https://www.city.kitamoto.lg.jp/soshiki/shiminkeizai/kankyou/gyomu/g1/1/index.html",
+      "known_urls": [
+        "https://www.city.kitamoto.lg.jp/soshiki/shiminkeizai/kankyou/gyomu/g1/1/1576024780045.html",
+        "https://www.city.kitamoto.lg.jp/soshiki/shiminkeizai/kankyou/gyomu/g1/1/19274.html",
+        "https://www.city.kitamoto.lg.jp/material/files/group/1/gomimanual_20260626.pdf",
+        "https://www.city.kitamoto.lg.jp/soshiki/shiminkeizai/kankyou/gyomu/g1/1/13164.html",
+        "https://www.city.kitamoto.lg.jp/soshiki/shiminkeizai/kankyou/gyomu/g1/1/16631.html",
+        "https://www.city.kitamoto.lg.jp/soshiki/shiminkeizai/kankyou/gyomu/g1/gomical/index.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00"
+    },
+    "kiyokawa": {
+      "label": "清川村",
+      "check_url": "https://www.town.kiyokawa.kanagawa.jp/soshiki/machizukuri/kankyou/index.html",
+      "known_urls": [
+        "https://www.town.kiyokawa.kanagawa.jp/soshiki/machizukuri/kankyou/2200.html",
+        "https://www.town.kiyokawa.kanagawa.jp/soshiki/machizukuri/kankyou/4145.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00"
+    },
+    "koori": {
+      "label": "桑折町",
+      "check_url": "https://www.town.koori.fukushima.jp/soshiki/7/index-2.html",
+      "known_urls": [
+        "https://www.town.koori.fukushima.jp/soshiki/7/8664.html",
+        "https://www.town.koori.fukushima.jp/soshiki/7/5489.html",
+        "https://www.town.koori.fukushima.jp/soshiki/7/2514.html",
+        "https://www.town.koori.fukushima.jp/soshiki/7/8340.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00"
+    },
+    "kujukuri": {
+      "label": "九十九里町",
+      "check_url": "https://www.town.kujukuri.chiba.jp/category/5-10-10-0-0.html",
+      "known_urls": [
+        "https://www.town.kujukuri.chiba.jp/0000008915.html",
+        "https://www.town.kujukuri.chiba.jp/0000008873.html",
+        "https://www.town.kujukuri.chiba.jp/0000008577.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00",
+      "check_note": "年末年始の業務日程ページにはごみの日程の記載なし"
+    },
+    "kunimi": {
+      "label": "国見町",
+      "check_url": "https://www.town.kunimi.fukushima.jp/soshiki/4/index-2.html",
+      "known_urls": [
+        "https://www.town.kunimi.fukushima.jp/soshiki/4/23250.html",
+        "https://www.town.kunimi.fukushima.jp/soshiki/4/19702.html",
+        "https://www.town.kunimi.fukushima.jp/soshiki/4/21084.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00"
+    },
+    "kusatsu_gunma": {
+      "label": "草津町",
+      "check_url": "https://www.town.kusatsu.gunma.jp/news/index.html",
+      "known_urls": [
+        "https://www.town.kusatsu.gunma.jp/s003/010/1127/20261127.html",
+        "https://www.town.kusatsu.gunma.jp/www/contents/1491298834520/files/wakekataj.pdf",
+        "https://www.town.kusatsu.gunma.jp/www/contents/1724977495254/index.html",
+        "https://www.town.kusatsu.gunma.jp/www/contents/1491295291018/files/gomi-shuushuubi.pdf",
+        "https://www.town.kusatsu.gunma.jp/www/contents/1486517238615/index.html",
+        "https://www.town.kusatsu.gunma.jp/s009/030/080/1755667982997/index.html"
+      ],
+      "last_checked": "2026-12-22T13:15:00+09:00"
     }
   }
 }
