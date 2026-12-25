@@ -3,7 +3,7 @@
    戦略: アプリシェル → キャッシュ優先 / データ → ネットワーク優先
 ===================================================== */
 
-const CACHE_NAME   = 'gomi-nico-v276';
+const CACHE_NAME   = 'gomi-nico-v280';
 const SHELL_ASSETS = [
   '/shiki/',
   '/shiki/index.html',
@@ -152,6 +152,9 @@ const SHELL_ASSETS = [
   '/moroyama/',
   '/kawajima/',
   '/yorii/',
+  '/oizumi/',
+  '/kannami/',
+  '/miyota/',
   '/script.js',
   '/data_shiki.json',
   '/data_warabi.json',
@@ -296,6 +299,9 @@ const SHELL_ASSETS = [
   '/data_moroyama.json',
   '/data_kawajima.json',
   '/data_yorii.json',
+  '/data_oizumi.json',
+  '/data_kannami.json',
+  '/data_miyota.json',
   '/manifest.json',
   '/favicon.ico',
   '/icons/favicon-32x32.png',
