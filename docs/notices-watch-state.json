@@ -379,6 +379,146 @@
       "check_note": "トップからお知らせ一覧を特定できず。ごみ関連の新着確認不可",
       "known_urls": [],
       "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "kyonan": {
+      "label": "鋸南町",
+      "check_url": "https://www.town.kyonan.chiba.jp/life/1/13/69/",
+      "known_urls": [
+        "https://www.town.kyonan.chiba.jp/soshiki/13/2865.html",
+        "https://www.town.kyonan.chiba.jp/soshiki/13/0014970.html",
+        "https://www.town.kyonan.chiba.jp/soshiki/18/0011828.html",
+        "https://www.town.kyonan.chiba.jp/soshiki/13/10322.html",
+        "https://www.town.kyonan.chiba.jp/soshiki/13/0013268.html",
+        "https://www.town.kyonan.chiba.jp/soshiki/13/1382.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "manazuru": {
+      "label": "真鶴町",
+      "check_url": "https://www.town.manazuru.kanagawa.jp/news.html",
+      "check_note": "data_manazuru.jsonのofficial_urlが404。新着情報ページは「現在、新着情報はございません」。令和8年度の収集カレンダーを確認できず、年末年始の収集日は未確認",
+      "known_urls": [
+        "https://www.town.manazuru.kanagawa.jp/soshiki/zeimuchomin/chominseikatsu/1341.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "mashiko": {
+      "label": "益子町",
+      "check_url": "https://www.town.mashiko.lg.jp/page/dir000504.html",
+      "known_urls": [
+        "https://www.town.mashiko.lg.jp/page/page000149.html",
+        "https://www.town.mashiko.lg.jp/page/page004495.html",
+        "https://www.town.mashiko.lg.jp/page/page001590.html",
+        "https://www.town.mashiko.lg.jp/page/page003275.html",
+        "https://www.town.mashiko.lg.jp/page/page000638.html",
+        "https://www.town.mashiko.lg.jp/page/page001507.html",
+        "https://www.town.mashiko.lg.jp/page/page003469.html",
+        "https://www.town.mashiko.lg.jp/page/page003276.html",
+        "https://www.town.mashiko.lg.jp/page/page001492.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "matsubushi": {
+      "label": "松伏町",
+      "check_url": "https://www.town.matsubushi.lg.jp/soshiki/7-1-0-0-0_1.html",
+      "known_urls": [
+        "https://www.town.matsubushi.lg.jp/0000003252.html",
+        "https://www.town.matsubushi.lg.jp/0000003200.html",
+        "https://www.town.matsubushi.lg.jp/0000000835.html",
+        "https://www.town.matsubushi.lg.jp/0000000824.html",
+        "https://www.town.matsubushi.lg.jp/0000000813.html",
+        "https://www.town.matsubushi.lg.jp/0000000809.html",
+        "https://www.town.matsubushi.lg.jp/0000000825.html",
+        "https://www.town.matsubushi.lg.jp/0000000858.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "matsuda": {
+      "label": "松田町",
+      "check_url": "https://town.matsuda.kanagawa.jp/soshiki/11/",
+      "known_urls": [
+        "https://town.matsuda.kanagawa.jp/soshiki/11/gomicalendar.html",
+        "https://town.matsuda.kanagawa.jp/soshiki/11/bear.html",
+        "https://town.matsuda.kanagawa.jp/soshiki/11/seikatu.html",
+        "https://town.matsuda.kanagawa.jp/soshiki/11/kamiomutsu-recycle.html",
+        "https://town.matsuda.kanagawa.jp/soshiki/11/sodaigomi.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "meiwa": {
+      "label": "明和町（群馬県）",
+      "check_url": "https://www.town.meiwa.gunma.jp/",
+      "known_urls": [
+        "https://www.town.meiwa.gunma.jp/life/soshiki/seisaku/media/kouhou_kouchou/5928.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "meiwa_mie": {
+      "label": "明和町（三重県）",
+      "check_url": "https://www.town.meiwa.mie.jp/kurashi/gomi/katei_gomi/index.html",
+      "known_urls": [
+        "https://www.town.meiwa.mie.jp/kurashi/gomi/katei_gomi/1417.html",
+        "https://www.town.meiwa.mie.jp/kurashi/gomi/katei_gomi/1418.html",
+        "https://www.town.meiwa.mie.jp/kurashi/gomi/katei_gomi/1429.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "mibu": {
+      "label": "壬生町",
+      "check_url": "https://www.town.mibu.tochigi.jp/category/bunya/seikatsukankyo/gomi/",
+      "known_urls": [
+        "https://www.town.mibu.tochigi.jp/docs/2026111800030/",
+        "https://www.town.mibu.tochigi.jp/docs/2025102400044/",
+        "https://www.town.mibu.tochigi.jp/docs/2018062900020/",
+        "https://www.town.mibu.tochigi.jp/docs/2014112800258/",
+        "https://www.town.mibu.tochigi.jp/docs/2024052200018/"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "midori": {
+      "label": "みどり市",
+      "check_url": "https://www.city.midori.gunma.jp/kurashi/1001622/1001711/index.html",
+      "known_urls": [
+        "https://www.city.midori.gunma.jp/kankyo/1001719/1007509/1007542/1009968.html",
+        "https://www.city.midori.gunma.jp/kurashi/1001622/1001711/1008574.html",
+        "https://www.city.midori.gunma.jp/kurashi/1001622/1001711/1001986.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "miho": {
+      "label": "美浦村",
+      "check_url": "https://www.vill.miho.lg.jp/kurashi-kankyou/kankyou-bika/gomisyori/index.html",
+      "known_urls": [
+        "https://www.vill.miho.lg.jp/kurashi-kankyou/kankyou-bika/gomisyori/page015861.html",
+        "https://www.vill.miho.lg.jp/kurashi-kankyou/kankyou-bika/gomisyori/gomi-calener/page015444.html",
+        "https://www.vill.miho.lg.jp/kurashi-kankyou/kankyou-bika/gomisyori/page000065.html",
+        "https://www.vill.miho.lg.jp/kurashi-kankyou/kankyou-bika/gomisyori/page000066.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "miki_kagawa": {
+      "label": "三木町",
+      "check_url": "https://www.town.miki.lg.jp/life/list.php?hdnSKBN=B&hdnCat=109",
+      "known_urls": [
+        "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=8908",
+        "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=8920",
+        "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=8840",
+        "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=8577",
+        "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=8603",
+        "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=5325"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
+    },
+    "minamialps": {
+      "label": "南アルプス市",
+      "check_url": "https://www.city.minami-alps.yamanashi.jp/kurashi/gomi/gomi/",
+      "check_note": "ごみ分類の一覧ページから個別記事のリンクを取得できず。トップページにもごみ関連の新着は見当たらず",
+      "known_urls": [
+        "https://www.city.minami-alps.yamanashi.jp/docs/1098.html",
+        "https://www.city.minami-alps.yamanashi.jp/docs/1097.html",
+        "https://www.city.minami-alps.yamanashi.jp/docs/1092.html"
+      ],
+      "last_checked": "2026-12-26T13:30:00+09:00"
     }
   }
 }
