@@ -64,7 +64,8 @@ for (const city of cities) {
   for (const [ak, a] of Object.entries(d.areas || {})) {
     if (!groupKeys.has(ak)) err(city, `areas.${ak} が area_groups に含まれていません`);
     for (const [k, v] of Object.entries(a)) {
-      if (k === 'name') continue;
+      // note は地区選択で集落名などを表示する説明文、desc も説明文で、収集曜日ではない
+      if (k === 'name' || k === 'note' || k === 'desc') continue;
       used.add(k);
       if (!cats.has(k)) err(city, `areas.${ak}.${k} に対応する categories がありません`);
       const days = Array.isArray(v) ? v : [v];
