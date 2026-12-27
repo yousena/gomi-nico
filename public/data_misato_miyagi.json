@@ -7703,6 +7703,14 @@
   },
   "notices": [
     {
+      "id": 5,
+      "type": "warn",
+      "date": "2026-12-21",
+      "title": "指定ごみ袋の特例措置は令和9年1月末の収集で終了します",
+      "body": "指定ごみ袋が買えない場合に市販の透明・半透明の袋で出せる特例措置は、令和9年1月末の収集分で終了します。2月1日以降は指定ごみ袋を使ってください。町は買いすぎを控えるよう呼びかけています。",
+      "url": "https://www.town.misato.miyagi.jp/08kankyo/gomi/gomibukuro-tokureisotisyuuryou.html"
+    },
+    {
       "id": 1,
       "type": "info",
       "date": "2026-04-01",
