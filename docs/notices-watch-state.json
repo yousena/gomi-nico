@@ -1,6 +1,114 @@
 {
   "_readme": "お知らせ（notices）定期監視タスク用の状態ファイル。週次スケジュールタスクが読み書きする。known_urlsは『既に把握済み＝新着として報告しない』URLの一覧。手動でdata_{city}.jsonにnoticesを追加した際は、このファイルのknown_urlsにもそのURLを追記しておくこと（忘れると次回の巡回で「新着候補」として二重報告される）。",
   "cities": {
+    "minamiboso": {
+      "label": "南房総市",
+      "check_url": "https://www.city.minamiboso.chiba.jp/soshiki/7-4-0-0-0_1.html",
+      "known_urls": [
+        "https://www.city.minamiboso.chiba.jp/0000015657.html",
+        "https://www.city.minamiboso.chiba.jp/0000025591.html",
+        "https://www.city.minamiboso.chiba.jp/0000023488.html"
+      ],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "minamiechizen": {
+      "label": "南越前町",
+      "check_url": "https://www.town.minamiechizen.lg.jp/kurasi/101/116/index.html",
+      "check_note": "一覧に日付がなく期間の絞り込み不可。新しいごみ関連のお知らせは確認できず",
+      "known_urls": [],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "minowa": {
+      "label": "箕輪町",
+      "check_url": "https://www.town.minowa.lg.jp/soshiki/kurashi_anzen/gyomu/1/2/index.html",
+      "check_note": "新着情報ページはJavaScript表示で読めないため、家庭ごみの一覧で確認",
+      "known_urls": [
+        "https://www.town.minowa.lg.jp/soshiki/kurashi_anzen/gyomu/1/2/350.html",
+        "https://www.town.minowa.lg.jp/soshiki/kurashi_anzen/gyomu/1/2/366.html",
+        "https://www.town.minowa.lg.jp/soshiki/kurashi_anzen/gyomu/1/2/344.html"
+      ],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "misato_miyagi": {
+      "label": "美里町",
+      "check_url": "https://www.town.misato.miyagi.jp/09oshirase/index.html",
+      "known_urls": [
+        "https://www.town.misato.miyagi.jp/08kankyo/gomi/gomibukuro-tokureisotisyuuryou.html"
+      ],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "misato_saitama": {
+      "label": "三郷市",
+      "check_url": "https://www.city.misato.lg.jp/kurashi_tetsuzuki/gomi_recycle/9784.html",
+      "known_urls": [
+        "https://www.city.misato.lg.jp/soshiki/shiminseikatsu/kurinraifu/info_gabage-recycle/9677.html",
+        "https://www.city.misato.lg.jp/soshiki/shiminseikatsu/kurinraifu/info_gabage-recycle/9753.html",
+        "https://www.city.misato.lg.jp/soshiki/shiminseikatsu/kurinraifu/info_gabage-recycle/2004.html",
+        "https://www.city.misato.lg.jp/soshiki/shiminseikatsu/kurinraifu/info_gabage-recycle/3439.html"
+      ],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "misawa": {
+      "label": "三沢市",
+      "check_url": "https://www.city.misawa.lg.jp/news/index.cfm/view.1.-.-.html",
+      "check_note": "新着にごみ関連なし",
+      "known_urls": [],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "moroyama": {
+      "label": "毛呂山町",
+      "check_url": "https://www.town.moroyama.saitama.jp/gyoseisite/kurashi_tetsuzuki/gomi_kankyo_pet/6/index.html",
+      "check_note": "直近2か月の新しいお知らせは確認できず",
+      "known_urls": [
+        "https://www.town.moroyama.saitama.jp/gyoseisite/kurashi_tetsuzuki/gomi_kankyo_pet/6/12920.html",
+        "https://www.town.moroyama.saitama.jp/gyoseisite/kurashi_tetsuzuki/gomi_kankyo_pet/6/12053.html"
+      ],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "mutsuzawa": {
+      "label": "睦沢町",
+      "check_url": "https://www.town.mutsuzawa.chiba.jp/kurashi/osirase",
+      "check_note": "一覧に日付表示がなく期間の絞り込み不可",
+      "known_urls": [
+        "https://www.town.mutsuzawa.chiba.jp/kurashi/%e3%81%94%e3%81%bf%e3%82%92%e7%9b%b4%e6%8e%a5%e6%8c%81%e3%81%a1%e8%be%bc%e3%82%80%e9%9a%9b%e3%81%af%e3%80%81%e8%ba%ab%e5%88%86%e8%a8%bc%e6%98%8e%e6%9b%b8%e3%82%92%e3%81%8a%e6%8c%81%e3%81%a1%e3%81%8f.html",
+        "https://www.town.mutsuzawa.chiba.jp/kurashi/osirase/%e4%b8%8d%e7%87%83%e3%81%94%e3%81%bf%e5%8f%8e%e9%9b%86%e8%bb%8a%e4%b8%a1%e3%81%ae%e7%81%ab%e7%81%bd%e4%ba%8b%e6%95%85%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6.html"
+      ],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "naganohara": {
+      "label": "長野原町",
+      "check_url": "https://www.town.naganohara.gunma.jp/life/?category=13",
+      "check_note": "新しいごみ関連のお知らせは確認できず（年末年始のごみ収集の案内ページも見つからず）",
+      "known_urls": [],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "naka": {
+      "label": "那珂市",
+      "check_url": "https://www.city.naka.lg.jp/kurashi-tetsuduki/gomi/",
+      "known_urls": [
+        "https://www.city.naka.lg.jp/kurashi-tetsuduki/gomi/gomi-shushu/page009190.html",
+        "https://www.city.naka.lg.jp/kurashi-tetsuduki/gomi/page011844.html",
+        "https://www.city.naka.lg.jp/kurashi-tetsuduki/gomi/page011583.html",
+        "https://www.city.naka.lg.jp/kurashi-tetsuduki/gomi/page011305.html"
+      ],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "nakagawa_tochigi": {
+      "label": "那珂川町",
+      "check_url": "https://www.town.tochigi-nakagawa.lg.jp/0066/genre2-0-001.html",
+      "check_note": "一覧に日付がなく期間の絞り込み不可。新しいお知らせ・年末年始の案内は確認できず",
+      "known_urls": [],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
+    "nakanojo": {
+      "label": "中之条町",
+      "check_url": "https://www.town.nakanojo.gunma.jp/soshiki/list1-1.html",
+      "known_urls": [
+        "https://www.town.nakanojo.gunma.jp/soshiki/5/13023.html",
+        "https://www.town.nakanojo.gunma.jp/soshiki/5/13037.html"
+      ],
+      "last_checked": "2026-12-27T13:00:00+09:00"
+    },
     "hayashima": {
       "label": "早島町",
       "check_url": "https://www.town.hayashima.lg.jp/news_list.html",
