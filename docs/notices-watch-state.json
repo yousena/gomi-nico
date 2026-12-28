@@ -1,6 +1,123 @@
 {
   "_readme": "お知らせ（notices）定期監視タスク用の状態ファイル。週次スケジュールタスクが読み書きする。known_urlsは『既に把握済み＝新着として報告しない』URLの一覧。手動でdata_{city}.jsonにnoticesを追加した際は、このファイルのknown_urlsにもそのURLを追記しておくこと（忘れると次回の巡回で「新着候補」として二重報告される）。",
   "cities": {
+    "yorii": {
+      "label": "寄居町",
+      "check_url": "https://www.town.yorii.saitama.jp/rss/10/list1.xml",
+      "known_urls": [
+        "https://www.town.yorii.saitama.jp/soshiki/11/tokubetsusyuusyuu.html",
+        "https://www.town.yorii.saitama.jp/soshiki/11/kounan-saikai.html",
+        "https://www.town.yorii.saitama.jp/soshiki/11/kanengomi-teishi.html",
+        "https://www.town.yorii.saitama.jp/uploaded/attachment/27407.pdf",
+        "https://www.town.yorii.saitama.jp/uploaded/attachment/23818.pdf",
+        "https://www.town.yorii.saitama.jp/soshiki/11/gomisyusyu.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "tarui": {
+      "label": "垂井町",
+      "check_url": "https://www.town.tarui.lg.jp/rss/10/list1.xml",
+      "known_urls": [
+        "https://www.town.tarui.lg.jp/site/gomi-risaikuru/16941.html",
+        "https://www.town.tarui.lg.jp/site/gomi-risaikuru/17105.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "rifu": {
+      "label": "利府町",
+      "check_url": "https://www.town.rifu.miyagi.jp/gyosei/kurashi_tetsuzuki/gomi_risaikuru/index.html",
+      "check_note": "新着情報一覧は空のため、ごみ・リサイクルのページ一覧で確認。直近2か月の更新は広告主募集のみ（対象外）",
+      "known_urls": [
+        "https://www.town.rifu.miyagi.jp/gyosei/kurashi_tetsuzuki/gomi_risaikuru/7195.html",
+        "https://www.town.rifu.miyagi.jp/gyosei/kurashi_tetsuzuki/gomi_risaikuru/6766.html",
+        "https://www.town.rifu.miyagi.jp/gyosei/kurashi_tetsuzuki/gomi_risaikuru/1355.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "ogose": {
+      "label": "越生町",
+      "check_url": "https://www.town.ogose.saitama.jp/kamei/machi/kankyo/index.html",
+      "check_note": "町の新着情報一覧は空で、ごみ収集ページは埼玉西部環境保全組合へのリンクのみ。お知らせは確認できず",
+      "known_urls": [
+        "https://www.town.ogose.saitama.jp/kamei/machi/kankyo/gyomuannai/gomi_calendar/1450931735922.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "yugawara": {
+      "label": "湯河原町",
+      "check_url": "https://www.town.yugawara.kanagawa.jp/rss/10/list1.xml",
+      "known_urls": [
+        "https://www.town.yugawara.kanagawa.jp/site/yuma-eikumi/27802.html",
+        "https://www.town.yugawara.kanagawa.jp/soshiki/7/30213.html",
+        "https://www.town.yugawara.kanagawa.jp/soshiki/7/30966.html",
+        "https://www.town.yugawara.kanagawa.jp/soshiki/7/30498.html",
+        "https://www.town.yugawara.kanagawa.jp/soshiki/7/29646.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "utazu": {
+      "label": "宇多津町",
+      "check_url": "https://www.town.utazu.lg.jp/rss/10/list1.xml",
+      "known_urls": [
+        "https://www.town.utazu.lg.jp/page/6038.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "shodoshima": {
+      "label": "小豆島町",
+      "check_url": "https://www.town.shodoshima.lg.jp/gyousei/kurashi_navi/12/gomi_katei/index.html",
+      "known_urls": [
+        "https://www.town.shodoshima.lg.jp/gyousei/kurashi_navi/12/gomi_katei/3738.html",
+        "https://www.town.shodoshima.lg.jp/gyousei/kurashi_navi/12/gomi_katei/3737.html",
+        "https://www.town.shodoshima.lg.jp/gyousei/kurashi_navi/12/gomi_katei/9399.html",
+        "https://www.town.shodoshima.lg.jp/gyousei/kurashi_navi/12/1868.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "oyama_shizuoka": {
+      "label": "小山町",
+      "check_url": "https://www.fuji-oyama.jp/rss/10/list1.xml",
+      "known_urls": [
+        "https://www.fuji-oyama.jp/page/7075.html",
+        "https://www.fuji-oyama.jp/page/6345.html",
+        "https://www.fuji-oyama.jp/page/1212.html",
+        "https://www.fuji-oyama.jp/page/1213.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "ninohe": {
+      "label": "二戸市",
+      "check_url": "https://www.city.ninohe.lg.jp/alllist/whatsnew",
+      "known_urls": [
+        "https://www.city.ninohe.lg.jp/info/4002"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "nanmoku": {
+      "label": "南牧村",
+      "check_url": "https://www.vill.nanmoku.gunma.jp/",
+      "check_note": "村公式サイトに接続できず（名前解決失敗）。サイト側の停止か、実行環境のネットワーク許可ドメイン外かは未確認。巡回未実施",
+      "known_urls": [],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "shirako": {
+      "label": "白子町",
+      "check_url": "https://www.town.shirako.lg.jp/rss/rss_new.xml",
+      "known_urls": [
+        "https://www.town.shirako.lg.jp/0000002270.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
+    "sosa": {
+      "label": "匝瑳市",
+      "check_url": "https://www.city.sosa.lg.jp/rss.php?mode=news&type=0",
+      "known_urls": [
+        "https://www.city.sosa.lg.jp/page/page003963.html",
+        "https://www.city.sosa.lg.jp/page/page002611.html",
+        "https://www.city.sosa.lg.jp/page/page007488.html"
+      ],
+      "last_checked": "2026-12-28T13:00:00+09:00"
+    },
     "hayashima": {
       "label": "早島町",
       "check_url": "https://www.town.hayashima.lg.jp/news_list.html",
