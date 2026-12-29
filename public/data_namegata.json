@@ -244,6 +244,14 @@
   "features": {},
   "notices": [
     {
+      "id": 3,
+      "type": "warn",
+      "date": "2026-12-29",
+      "title": "12月31日〜1月3日はごみ収集がありません",
+      "body": "行方市では年末年始の12月31日から1月3日まで収集を行いません。この期間はアプリのカレンダーに収集日が表示されていても出さないでください。",
+      "url": "https://www.city.namegata.ibaraki.jp/seikatsu/seikatsu-kankyo/page000061.html"
+    },
+    {
       "id": 1,
       "type": "info",
       "date": "2026-09",

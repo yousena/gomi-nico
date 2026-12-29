@@ -379,6 +379,148 @@
       "check_note": "トップからお知らせ一覧を特定できず。ごみ関連の新着確認不可",
       "known_urls": [],
       "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "namegata": {
+      "label": "行方市",
+      "check_url": "https://www.city.namegata.ibaraki.jp/seikatsu/seikatsu-kankyo/",
+      "known_urls": [
+        "https://www.city.namegata.ibaraki.jp/seikatsu/seikatsu-kankyo/page000061.html",
+        "https://www.city.namegata.ibaraki.jp/seikatsu/seikatsu-kankyo/page015718.html",
+        "https://www.city.namegata.ibaraki.jp/seikatsu/seikatsu-kankyo/page015717.html",
+        "https://www.city.namegata.ibaraki.jp/seikatsu/seikatsu-kankyo/page015716.html",
+        "https://www.city.namegata.ibaraki.jp/seikatsu/seikatsu-kankyo/page009324.html",
+        "https://www.city.namegata.ibaraki.jp/seikatsu/seikatsu-kankyo/page008701.html",
+        "https://www.city.namegata.ibaraki.jp/seikatsu/seikatsu-kankyo/page008698.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "namegawa": {
+      "label": "滑川町",
+      "check_url": "https://www.town.namegawa.saitama.jp/soshikikarasagasu/kankyoka/gomi_kankyo_pet/2/index.html",
+      "known_urls": [
+        "https://www.town.namegawa.saitama.jp/soshikikarasagasu/kankyoka/gomi_kankyo_pet/2/5138.html",
+        "https://www.town.namegawa.saitama.jp/soshikikarasagasu/kankyoka/gomi_kankyo_pet/2/2868.html",
+        "https://www.town.namegawa.saitama.jp/soshikikarasagasu/kankyoka/gomi_kankyo_pet/2/2946.html",
+        "https://www.town.namegawa.saitama.jp/soshikikarasagasu/kankyoka/gomi_kankyo_pet/2/5299.html",
+        "https://www.town.namegawa.saitama.jp/soshikikarasagasu/kankyoka/gomi_kankyo_pet/2/5371.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "ninomiya": {
+      "label": "二宮町",
+      "check_url": "https://www.town.ninomiya.kanagawa.jp/mirai_dukuri/0000001437.html",
+      "known_urls": [
+        "https://www.town.ninomiya.kanagawa.jp/mirai_dukuri/0000001968.html",
+        "https://www.town.ninomiya.kanagawa.jp/mirai_dukuri/0000001333.html",
+        "https://www.town.ninomiya.kanagawa.jp/0000002920.html",
+        "https://www.town.ninomiya.kanagawa.jp/0000001424.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "nishigo": {
+      "label": "西郷村",
+      "check_url": "https://www.vill.nishigo.fukushima.jp/purpose/gominotoriatsukai/gomi_syusyu/index.html",
+      "known_urls": [
+        "https://www.vill.nishigo.fukushima.jp/purpose/gominotoriatsukai/gomi_syusyu/1609.html",
+        "https://www.vill.nishigo.fukushima.jp/purpose/gominotoriatsukai/gomi_syusyu/1607.html",
+        "https://www.vill.nishigo.fukushima.jp/purpose/gominotoriatsukai/gomi_syusyu/1618.html",
+        "https://www.vill.nishigo.fukushima.jp/purpose/gominotoriatsukai/gomi_bunbetuhouhou/1608.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "nogi": {
+      "label": "野木町",
+      "check_url": "https://www.town.nogi.lg.jp/kurashi/gomi/",
+      "known_urls": [
+        "https://www.town.nogi.lg.jp/kurashi/gomi/gomi_keikaku/page000508.html",
+        "https://www.town.nogi.lg.jp/kurashi/gomi/page007301.html",
+        "https://www.town.nogi.lg.jp/kurashi/gomi/page006925.html",
+        "https://www.town.nogi.lg.jp/kurashi/gomi/page006874.html",
+        "https://www.town.nogi.lg.jp/kurashi/gomi/page006597.html",
+        "https://www.town.nogi.lg.jp/kurashi/gomi/page007102.html",
+        "https://www.town.nogi.lg.jp/kurashi/gomi/page007103.html",
+        "https://www.town.nogi.lg.jp/kurashi/gomi/page006728.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "oamishirasato": {
+      "label": "大網白里市",
+      "check_url": "https://www.city.oamishirasato.lg.jp/category/62-4-1-0-0-0-0-0-0-0.html",
+      "known_urls": [
+        "https://www.city.oamishirasato.lg.jp/0000013555.html",
+        "https://www.city.oamishirasato.lg.jp/0000012877.html",
+        "https://www.city.oamishirasato.lg.jp/0000014972.html",
+        "https://www.city.oamishirasato.lg.jp/0000015513.html",
+        "https://www.city.oamishirasato.lg.jp/0000014599.html",
+        "https://www.city.oamishirasato.lg.jp/0000013621.html",
+        "https://www.city.oamishirasato.lg.jp/0000011022.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "oarai": {
+      "label": "大洗町",
+      "check_url": "https://www.town.oarai.lg.jp/category/cat1/gomi-cat1/",
+      "known_urls": [
+        "https://www.town.oarai.lg.jp/cat1/gomi-cat1/gomi/35696/",
+        "https://www.town.oarai.lg.jp/cat1/gomi-cat1/gomi/12473/",
+        "https://www.town.oarai.lg.jp/cat1/gomi-cat1/gomi/33981/",
+        "https://www.town.oarai.lg.jp/cat1/gomi-cat1/gomi/1098/"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "ohtawara": {
+      "label": "大田原市",
+      "check_url": "https://www.city.ohtawara.tochigi.jp/category/bunya/life/recycling/",
+      "known_urls": [
+        "https://www.city.ohtawara.tochigi.jp/docs/2013082767875/",
+        "https://www.city.ohtawara.tochigi.jp/docs/2013082776969/",
+        "https://www.city.ohtawara.tochigi.jp/docs/2026091400046/",
+        "https://www.city.ohtawara.tochigi.jp/docs/2023082400016/"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "oi": {
+      "label": "大井町",
+      "check_url": "https://www.town.oi.kanagawa.jp/soshiki/9/",
+      "known_urls": [
+        "https://www.town.oi.kanagawa.jp/soshiki/9/gomi-2026.html",
+        "https://www.town.oi.kanagawa.jp/soshiki/9/jigyokei-gomi.html",
+        "https://www.town.oi.kanagawa.jp/soshiki/9/dekinaimono.html",
+        "https://www.town.oi.kanagawa.jp/soshiki/9/gomi-bukuro.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "oiso": {
+      "label": "大磯町",
+      "check_url": "https://www.town.oiso.kanagawa.jp/kurashi/gomi/shinbunbetsu/index.html",
+      "known_urls": [
+        "https://www.town.oiso.kanagawa.jp/kurashi/gomi/shinbunbetsu/23741.html",
+        "https://www.town.oiso.kanagawa.jp/kurashi/gomi/shinbunbetsu/24764.html",
+        "https://www.town.oiso.kanagawa.jp/kurashi/gomi/shinbunbetsu/24772.html",
+        "https://www.town.oiso.kanagawa.jp/kurashi/gomi/14180.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "okegawa": {
+      "label": "桶川市",
+      "check_url": "https://www.city.okegawa.lg.jp/soshiki/shiminseikatsu/recycle/gomi/gomi_recycle/index.html",
+      "known_urls": [
+        "https://www.city.okegawa.lg.jp/soshiki/shiminseikatsu/recycle/gomi/gomi_recycle/2387.html",
+        "https://www.city.okegawa.lg.jp/soshiki/shiminseikatsu/recycle/gomi/gomi_recycle/15394.html",
+        "https://www.city.okegawa.lg.jp/soshiki/shiminseikatsu/recycle/gomi/gomi_recycle/15144.html",
+        "https://www.city.okegawa.lg.jp/soshiki/shiminseikatsu/recycle/gomi/gomi_recycle/9258.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
+    },
+    "omitama": {
+      "label": "小美玉市",
+      "check_url": "https://www.city.omitama.lg.jp/0013/genre1-0-001.html",
+      "known_urls": [
+        "https://www.city.omitama.lg.jp/0013/info-0000010240-0.html",
+        "https://www.city.omitama.lg.jp/0110/info-0000012330-0.html",
+        "https://www.city.omitama.lg.jp/0071/info-0000000082-0.html"
+      ],
+      "last_checked": "2026-12-29T13:00:00+09:00"
     }
   }
 }
