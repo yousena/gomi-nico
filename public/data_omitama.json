@@ -5439,14 +5439,31 @@
     }
   ],
   "features": {
-    "notice": false,
+    "notice": true,
     "faq": true,
     "vendor": false,
     "contact": true,
     "language": true,
     "affiliate": true
   },
-  "notices": [],
+  "notices": [
+    {
+      "id": 1,
+      "type": "warn",
+      "date": "2026-12-29",
+      "title": "12月31日〜1月3日はごみ収集がありません",
+      "body": "令和8年度の収集日カレンダーでは12月31日から1月3日まで収集がありません。燃やすごみの年末最終日／年始初日は、小川A・美野里Bが12月29日／1月5日、小川B・美野里A・玉里が12月28日／1月4日です。",
+      "url": "https://www.city.omitama.lg.jp/0110/info-0000012330-0.html"
+    },
+    {
+      "id": 2,
+      "type": "info",
+      "date": "2026-11-10",
+      "title": "年末年始のごみの自己搬入",
+      "body": "霞台クリーンセンターみらいと中継センターへの持ち込みは、年内は12月30日（水）まで、年始は1月4日（月）からです。受付で免許証の提示が必要です。混雑するため、できるだけ集積所を利用してください。",
+      "url": "https://www.city.omitama.lg.jp/0013/info-0000010240-0.html"
+    }
+  ],
   "rules": {
     "title": "ごみ出しルール",
     "items": [
