@@ -64,9 +64,16 @@ for (const city of cities) {
   for (const [ak, a] of Object.entries(d.areas || {})) {
     if (!groupKeys.has(ak)) err(city, `areas.${ak} が area_groups に含まれていません`);
     for (const [k, v] of Object.entries(a)) {
-      if (k === 'name') continue;
+      // note は地区選択で集落名などを表示する説明文、desc も説明文で、収集曜日ではない
+      if (k === 'name' || k === 'note' || k === 'desc') continue;
       used.add(k);
       if (!cats.has(k)) err(city, `areas.${ak}.${k} に対応する categories がありません`);
+      // 特定日リスト { dates: [...] }（script.js の isExtendedSchedule と同じ形式）は日付の書式を検査する
+      if (v && Array.isArray(v.dates) && v.day === undefined) {
+        const bad = v.dates.filter((s) => !/^\d{4}-\d{2}-\d{2}$/.test(s) || Number.isNaN(Date.parse(s)));
+        if (!v.dates.length || bad.length) err(city, `areas.${ak}.${k}.dates が空または不正: ${bad.slice(0, 3).join(',')}`);
+        continue;
+      }
       const days = Array.isArray(v) ? v : [v];
       for (const x of days) {
         const day = typeof x === 'object' ? x.day : x;
