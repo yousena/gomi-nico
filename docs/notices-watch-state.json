@@ -379,6 +379,125 @@
       "check_note": "トップからお知らせ一覧を特定できず。ごみ関連の新着確認不可",
       "known_urls": [],
       "last_checked": "2026-12-15T13:00:00+09:00"
+    },
+    "onjuku": {
+      "label": "御宿町",
+      "check_url": "https://www.town.onjuku.chiba.jp/sub1/6/",
+      "check_note": "充電式電池の無料回収（25.html）はnotices未掲載だが掲載日が不明のため反映せず",
+      "known_urls": [
+        "https://www.town.onjuku.chiba.jp/sub1/6/gomidashi.html",
+        "https://www.town.onjuku.chiba.jp/sub1/6/25.html",
+        "https://www.town.onjuku.chiba.jp/sub1/6/26.html",
+        "https://www.town.onjuku.chiba.jp/sub1/6/sodaigomikobetu.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "otaki": {
+      "label": "大多喜町",
+      "check_url": "https://www.town.otaki.chiba.jp/kurashi/gomi/index.html",
+      "known_urls": [
+        "https://www.town.otaki.chiba.jp/kurashi/gomi/1041.html",
+        "https://www.town.otaki.chiba.jp/kurashi/gomi/3090.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "otsuki": {
+      "label": "大月市",
+      "check_url": "https://www.city.otsuki.yamanashi.jp/kurashi/gomi/",
+      "known_urls": [
+        "https://www.city.otsuki.yamanashi.jp/kurashi/gomi/2026-0608-1614-8.html",
+        "https://www.city.otsuki.yamanashi.jp/kurashi/gomi/marutanomori.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "oyabe_toyama": {
+      "label": "小矢部市",
+      "check_url": "https://www.city.oyabe.toyama.jp/kurashi/1002145/1002146/index.html",
+      "known_urls": [
+        "https://www.city.oyabe.toyama.jp/kurashi/1002145/1002146/1007358/index.html",
+        "https://www.city.oyabe.toyama.jp/kurashi/1002145/1002146/1007257.html",
+        "https://www.city.oyabe.toyama.jp/kurashi/1002145/1002146/1002153/1002155.html",
+        "https://www.city.oyabe.toyama.jp/kurashi/1002145/1002146/1005425.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "ryugasaki": {
+      "label": "龍ケ崎市",
+      "check_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/index.html",
+      "known_urls": [
+        "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/nenmatsunenshigomi.html",
+        "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/disaster-waste.html",
+        "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/gomi_rinjisochi.html",
+        "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/syori/lithium-ion-recycle.html",
+        "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/2013080701567.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "sakai": {
+      "label": "境町",
+      "check_url": "https://www.town.ibaraki-sakai.lg.jp/page/dir000021.html",
+      "known_urls": [
+        "https://www.town.ibaraki-sakai.lg.jp/page/page004296.html",
+        "https://www.town.ibaraki-sakai.lg.jp/page/page003820.html",
+        "https://www.town.ibaraki-sakai.lg.jp/page/page004194.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "sakuragawa": {
+      "label": "桜川市",
+      "check_url": "https://www.city.sakuragawa.lg.jp/kurashi/seikatsu_kankyou/garbage/index.html",
+      "known_urls": [
+        "https://www.city.sakuragawa.lg.jp/kurashi/seikatsu_kankyou/garbage/page010318.html",
+        "https://www.city.sakuragawa.lg.jp/kurashi/seikatsu_kankyou/garbage/page010425.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "satte": {
+      "label": "幸手市",
+      "check_url": "https://www.city.satte.lg.jp/kurashi_tetsuduki/gomi_recycle/1/index.html",
+      "known_urls": [
+        "https://www.city.satte.lg.jp/kurashi_tetsuduki/gomi_recycle/1/12933.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "shibayama": {
+      "label": "芝山町",
+      "check_url": "https://www.town.shibayama.lg.jp/soshiki/7-5-0-0-0_1.html",
+      "known_urls": [
+        "https://www.town.shibayama.lg.jp/0000005619.html",
+        "https://www.town.shibayama.lg.jp/0000006699.html",
+        "https://www.town.shibayama.lg.jp/0000002150.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "shimonita": {
+      "label": "下仁田町",
+      "check_url": "https://www.town.shimonita.lg.jp/m02/m01/m05/m09/index.html",
+      "check_note": "日付付きのお知らせ一覧はなく、収集日などはPDF掲載",
+      "known_urls": [],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "shinagawa": {
+      "label": "品川区",
+      "check_url": "https://www.city.shinagawa.tokyo.jp/kurashi/gomi/index.html",
+      "check_note": "非純正バッテリーパック火災の注意喚起（1003923.html、2026-10-01更新）は直近2か月より前のため未反映",
+      "known_urls": [
+        "https://www.city.shinagawa.tokyo.jp/kurashi/gomi/1009407/1003963/1003918.html",
+        "https://www.city.shinagawa.tokyo.jp/kurashi/gomi/1009407/1003963/1003949.html",
+        "https://www.city.shinagawa.tokyo.jp/kurashi/gomi/1009407/1009408/1003926.html",
+        "https://www.city.shinagawa.tokyo.jp/kurashi/gomi/1003962/1009404/1003923.html"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
+    },
+    "shioya": {
+      "label": "塩谷町",
+      "check_url": "https://www.town.shioya.tochigi.jp/menu/18",
+      "known_urls": [
+        "https://www.town.shioya.tochigi.jp/info/54",
+        "https://www.town.shioya.tochigi.jp/info/52",
+        "https://www.town.shioya.tochigi.jp/info/1480"
+      ],
+      "last_checked": "2027-01-02T13:00:00+09:00"
     }
   }
 }
